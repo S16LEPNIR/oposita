@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Préstamos",
+  "pagina": 6,
+  "linea": 366,
+  "filas": 0,
+  "intro": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2026-L-P1-049",
+   "2026-L-P1-050",
+   "2026-L-P1-051",
+   "2026-L-P1-052",
+   "2026-L-P1-053",
+   "2026-L-P1-054"
+  ]
+ },
+ {
+  "nombre": "Desplazamientos",
+  "pagina": 7,
+  "linea": 432,
+  "filas": 0,
+  "intro": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2026-L-P1-055",
+   "2026-L-P1-056",
+   "2026-L-P1-057",
+   "2026-L-P1-058",
+   "2026-L-P1-059",
+   "2026-L-P1-060"
+  ]
+ }
+]

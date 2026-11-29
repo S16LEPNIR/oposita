@@ -1,0 +1,126 @@
+/* ———————————————— Orbe del asistente ———————————————— */
+.orbe { position: relative; width: var(--tam); height: var(--tam); flex: none; }
+.orbe-halo { position: absolute; inset: -8%; border-radius: 50%; background: radial-gradient(closest-side, rgba(185, 174, 255, .55), rgba(247, 161, 196, .25) 60%, transparent 72%); opacity: 0; pointer-events: none; }
+.orbe-nucleo {
+  position: absolute; inset: 0; border-radius: 50%; overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 25%, #FFD9C2 0%, transparent 42%),
+    radial-gradient(circle at 75% 70%, var(--aurora-3) 0%, transparent 55%),
+    radial-gradient(circle at 20% 80%, var(--aurora-2) 0%, transparent 50%),
+    linear-gradient(160deg, var(--aurora-1) 5%, #FFA36C 30%, var(--aurora-2) 58%, var(--aurora-3) 82%, var(--aurora-4));
+  box-shadow: inset 0 -10px 24px rgba(80, 60, 160, .25), inset 0 8px 18px rgba(255, 255, 255, .35), 0 18px 40px -12px rgba(242, 120, 92, .45), 0 10px 30px -10px rgba(143, 184, 240, .55);
+}
+.orbe-remolino {
+  position: absolute; inset: -30%;
+  background: conic-gradient(from 0deg, transparent 0 20%, rgba(255, 255, 255, .28) 30%, transparent 45%, rgba(185, 174, 255, .35) 62%, transparent 78%);
+  filter: blur(calc(var(--tam) * .08));
+  animation: remolino 14s linear infinite;
+  mix-blend-mode: soft-light;
+}
+.orbe-brillo { position: absolute; left: 18%; top: 10%; width: 38%; height: 26%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, .75), transparent); filter: blur(1px); transform: rotate(-22deg); }
+.orbe.hablando .orbe-remolino { animation-duration: 4s; }
+@keyframes remolino { to { transform: rotate(360deg); } }
+[data-efectos="reducidos"] .orbe-remolino { animation: none; }
+
+/* ———————————————— Interruptor día/noche (ref. 14 + anillos de ref. 13) ———————————————— */
+.interruptor-dn {
+  --w: 88px; --h: 40px; --pad: 4px; --b: calc(var(--h) - var(--pad) * 2);
+  position: relative; width: var(--w); height: var(--h); border-radius: var(--r-pildora); overflow: hidden; flex: none;
+  background: linear-gradient(180deg, #3F8FE6, #7DB7F2);
+  box-shadow: inset 0 3px 6px rgba(15, 30, 60, .35), inset 0 -1px 2px rgba(255, 255, 255, .5), 0 1px 0 rgba(255, 255, 255, .7);
+  transition: background 600ms var(--ease-suave);
+}
+.interruptor-dn .anillos { position: absolute; inset: 0; pointer-events: none; transition: transform 600ms var(--ease-suave); }
+.interruptor-dn .anillos i { position: absolute; top: 50%; left: calc(var(--pad) + var(--b) / 2); width: calc(var(--b) * var(--s)); height: calc(var(--b) * var(--s)); border-radius: 50%; translate: -50% -50%; background: rgba(255, 255, 255, var(--o)); }
+.interruptor-dn .nube { position: absolute; border-radius: 50%; background: #F4F8FF; transition: transform 600ms var(--ease-suave), opacity 400ms; box-shadow: 0 -2px 0 rgba(255,255,255,.6) inset; }
+.interruptor-dn .estrella { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #fff; opacity: 0; transform: translateY(8px) scale(.4); transition: opacity 400ms 150ms, transform 600ms var(--ease-suave); box-shadow: 0 0 4px rgba(255,255,255,.8); }
+.interruptor-dn .astro {
+  position: absolute; top: var(--pad); left: var(--pad); width: var(--b); height: var(--b); border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #FFE37A, #FFC92E 60%, #F7B500);
+  box-shadow: 0 3px 6px rgba(120, 80, 0, .35), inset 0 -2px 3px rgba(200, 120, 0, .35), inset 0 2px 2px rgba(255, 255, 255, .6);
+  transition: transform 600ms var(--ease-salto), background 600ms var(--ease-suave);
+}
+.interruptor-dn .crater { position: absolute; border-radius: 50%; background: rgba(120, 130, 150, .55); box-shadow: inset 1px 1px 2px rgba(0,0,0,.25); opacity: 0; transform: scale(.3); transition: opacity 300ms 250ms, transform 400ms 250ms var(--ease-salto); }
+.interruptor-dn[aria-checked="true"] { background: linear-gradient(180deg, #121A33, #2B3557); }
+.interruptor-dn[aria-checked="true"] .astro { transform: translateX(calc(var(--w) - var(--b) - var(--pad) * 2)); background: radial-gradient(circle at 35% 30%, #F4F6FA, #D5DAE3 60%, #B9C0CC); box-shadow: 0 3px 8px rgba(0, 0, 0, .45), inset 0 -2px 3px rgba(60, 70, 90, .35), inset 0 2px 2px rgba(255, 255, 255, .7); }
+.interruptor-dn[aria-checked="true"] .crater { opacity: 1; transform: scale(1); }
+.interruptor-dn[aria-checked="true"] .anillos { transform: translateX(calc(var(--w) - var(--b) - var(--pad) * 2)); }
+.interruptor-dn[aria-checked="true"] .anillos i { background: rgba(200, 210, 255, calc(var(--o) * .6)); }
+.interruptor-dn[aria-checked="true"] .nube { transform: translateY(28px); opacity: 0; }
+.interruptor-dn[aria-checked="true"] .estrella { opacity: .95; transform: none; }
+.interruptor-dn:active .astro { scale: .94; }
+
+/* ———————————————— Interruptor liso (canal hundido) ———————————————— */
+.interruptor {
+  position: relative; width: 50px; height: 30px; border-radius: var(--r-pildora); flex: none;
+  background: var(--hundido); box-shadow: inset 0 2px 4px rgba(0, 0, 0, .14), inset 0 -1px 1px rgba(255, 255, 255, .35);
+  transition: background 300ms var(--ease-suave);
+}
+.interruptor::after {
+  content: ''; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%;
+  background: linear-gradient(180deg, #FFFFFF, #F1EFF7); box-shadow: 0 2px 5px rgba(0, 0, 0, .22), inset 0 -1px 1px rgba(0, 0, 0, .06);
+  transition: transform 320ms var(--ease-salto);
+}
+.interruptor[aria-checked="true"] { background: var(--primario); }
+.interruptor[aria-checked="true"]::after { transform: translateX(20px); }
+
+/* ———————————————— Control segmentado / píldoras ———————————————— */
+.segmentos { display: flex; gap: 4px; padding: 4px; border-radius: var(--r-pildora); background: var(--hundido); box-shadow: inset 0 1px 3px rgba(0,0,0,.08); }
+.segmentos button { flex: 1; height: 34px; padding: 0 14px; border-radius: var(--r-pildora); font: 500 13.5px/1 var(--f-texto); color: var(--texto-suave); transition: background 250ms var(--ease-suave), color 250ms, box-shadow 250ms; white-space: nowrap; }
+.segmentos button[aria-pressed="true"] { background: var(--superficie); color: var(--texto); box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 4px 10px -4px rgba(0,0,0,.18); }
+.segmentos button:not([aria-pressed="true"]):hover { color: var(--texto); }
+
+/* ———————————————— Ventanas emergentes de cristal ———————————————— */
+.velo { position: fixed; inset: 0; display: grid; place-items: center; padding: 24px; background: color-mix(in srgb, var(--fondo) 30%, transparent); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.ventana {
+  width: min(520px, 100%); max-height: calc(100dvh - 48px); overflow: auto; overscroll-behavior: contain;
+  padding: 32px; border-radius: 28px; background: var(--cristal-fondo-fuerte);
+  scrollbar-width: thin;
+}
+.ventana h2 { font-size: 24px; line-height: 1.25; }
+.ventana .acciones { display: flex; gap: 12px; justify-content: flex-end; margin-top: 28px; flex-wrap: wrap; }
+.ventana .acciones .btn { min-width: 120px; }
+.ventana .acciones .btn-fantasma { height: 52px; min-width: 0; padding: 0 18px; font: 600 15px/1 var(--f-titulo); }
+.ventana .texto { margin-top: 10px; color: var(--texto-suave); font-size: 15.5px; line-height: 1.55; }
+.ventana-asistente { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: start; }
+
+/* Hoja inferior (móvil) */
+.hoja { position: fixed; left: 0; right: 0; bottom: 0; max-height: 78dvh; overflow: auto; overscroll-behavior: contain;
+  padding: 10px 22px calc(22px + env(safe-area-inset-bottom)); border-radius: 28px 28px 0 0; background: var(--cristal-fondo-fuerte); touch-action: pan-y; }
+.hoja .asa { width: 42px; height: 5px; border-radius: 3px; background: var(--linea-fuerte); margin: 4px auto 14px; }
+
+/* ———————————————— Foto de perfil ———————————————— */
+.avatar { position: relative; width: var(--tam); height: var(--tam); flex: none; border-radius: 50%; padding: 0; }
+.avatar-img { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; display: grid; place-items: center;
+  background: linear-gradient(150deg, var(--aurora-1), var(--aurora-2) 55%, var(--aurora-3));
+  box-shadow: 0 0 0 3px var(--superficie), 0 0 0 4.5px color-mix(in srgb, var(--primario) 55%, transparent), 0 10px 24px -8px rgba(30, 27, 46, .35); }
+.avatar-img img { width: 100%; height: 100%; object-fit: cover; }
+.avatar-iniciales { font: 700 calc(var(--tam) * .36)/1 var(--f-titulo); color: #fff; letter-spacing: .02em; text-shadow: 0 1px 2px rgba(0,0,0,.15); }
+.avatar-anillo { position: absolute; inset: -4px; border-radius: 50%; box-shadow: 0 0 0 3px var(--primario); opacity: 0; pointer-events: none; }
+.avatar.hablando .avatar-img { box-shadow: 0 0 0 3px var(--superficie), 0 0 0 5px var(--primario), 0 10px 24px -8px rgba(30, 27, 46, .35); }
+.avatar-camara { position: absolute; right: -2px; bottom: -2px; width: calc(var(--tam) * .34); height: calc(var(--tam) * .34); min-width: 26px; min-height: 26px; border-radius: 50%;
+  display: grid; place-items: center; font-size: calc(var(--tam) * .17); background: var(--boton); color: var(--boton-texto);
+  box-shadow: 0 0 0 3px var(--superficie), 0 4px 10px -3px rgba(0,0,0,.35); transition: transform 200ms var(--ease-salto); }
+.avatar.editable { cursor: pointer; }
+.avatar.editable:hover .avatar-camara { transform: scale(1.12); }
+.avatar.editable:hover .avatar-img img { filter: brightness(.92); }
+.avatar.editable:active { transform: scale(.97); }
+.avatar-iniciales.vacio { display: grid; place-items: center; font-size: calc(var(--tam) * .46); opacity: .92; }
+.avatar-iniciales.vacio svg { stroke-width: 1.6; }
+
+/* ———————————————— Burbuja 3D del asistente (WebGL) ———————————————— */
+.orbe-3d .orbe-nucleo { display: none; }
+.orbe-3d { isolation: isolate; }
+.orbe-3d::before { /* resplandor suave detrás de la burbuja */
+  content: ''; position: absolute; inset: -18%; border-radius: 50%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(122, 77, 255, .38), rgba(168, 98, 255, .14) 55%, transparent 75%);
+  filter: blur(calc(var(--tam) * .06));
+  animation: resplandor 5s ease-in-out infinite;
+}
+[data-modo="claro"] .orbe-3d::before { background: radial-gradient(closest-side, rgba(122, 77, 255, .22), rgba(240, 166, 244, .12) 55%, transparent 75%); }
+.orbe-3d.hablando::before { animation-duration: 1.6s; }
+@keyframes resplandor { 50% { transform: scale(1.08); opacity: .8; } }
+.burbuja-gl { position: absolute; left: 50%; top: 50%; width: calc(var(--tam) * 1.5); height: calc(var(--tam) * 1.5); margin: calc(var(--tam) * -.75) 0 0 calc(var(--tam) * -.75); pointer-events: none; }
+.orbe-3d .orbe-halo { background: radial-gradient(closest-side, rgba(160, 120, 255, .5), rgba(231, 182, 255, .2) 60%, transparent 72%); }
+.ventana-asistente .orbe { margin: 14px 6px 0 14px; }
+.ventana { overflow-x: hidden; }

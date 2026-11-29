@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Academia",
+  "pagina": 6,
+  "linea": 354,
+  "filas": 14,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2025-LX-P1-049",
+   "2025-LX-P1-050",
+   "2025-LX-P1-051",
+   "2025-LX-P1-052",
+   "2025-LX-P1-053",
+   "2025-LX-P1-054"
+  ]
+ },
+ {
+  "nombre": "Archivos",
+  "pagina": 7,
+  "linea": 417,
+  "filas": 8,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2025-LX-P1-055",
+   "2025-LX-P1-056",
+   "2025-LX-P1-057",
+   "2025-LX-P1-058",
+   "2025-LX-P1-059",
+   "2025-LX-P1-060"
+  ]
+ }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "app-oposiciones",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "App personal de repaso de oposiciones (AGE). Uso estrictamente personal: no publicar.",
+  "scripts": {
+    "dev": "vite",
+    "movil": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "extraer": "node scripts/extraer.mjs",
+    "validar": "node scripts/validar.mjs",
+    "capturas": "node scripts/capturas.mjs",
+    "publicar": "node scripts/publicar_web.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/poppins": "^5.1.0",
+    "gsap": "^3.12.5",
+    "lucide": "^0.460.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "playwright": "^1.49.0",
+    "sharp": "^0.33.5",
+    "sherpa-onnx-node": "^1.12.40",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^0.21.0"
+  }
+}

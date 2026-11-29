@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Librería",
+  "pagina": 1,
+  "linea": 242,
+  "filas": 1,
+  "intro": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "desde": 41,
+  "hasta": 46,
+  "preguntas": [
+   "2017-L-P1-041",
+   "2017-L-P1-042",
+   "2017-L-P1-043",
+   "2017-L-P1-044",
+   "2017-L-P1-045",
+   "2017-L-P1-046"
+  ]
+ },
+ {
+  "nombre": "Tasaciones",
+  "pagina": 1,
+  "linea": 331,
+  "filas": 1,
+  "intro": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "desde": 55,
+  "hasta": 60,
+  "preguntas": [
+   "2017-L-P1-055",
+   "2017-L-P1-056",
+   "2017-L-P1-057",
+   "2017-L-P1-058",
+   "2017-L-P1-059",
+   "2017-L-P1-060"
+  ]
+ }
+]

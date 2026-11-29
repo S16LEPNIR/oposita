@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Ponencias",
+  "pagina": 6,
+  "linea": 361,
+  "filas": 23,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2023-L-P1-049",
+   "2023-L-P1-050",
+   "2023-L-P1-051",
+   "2023-L-P1-052",
+   "2023-L-P1-053",
+   "2023-L-P1-054"
+  ]
+ },
+ {
+  "nombre": "Flores",
+  "pagina": 7,
+  "linea": 436,
+  "filas": 26,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2023-L-P1-055",
+   "2023-L-P1-056",
+   "2023-L-P1-057",
+   "2023-L-P1-058",
+   "2023-L-P1-059",
+   "2023-L-P1-060"
+  ]
+ }
+]

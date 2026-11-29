@@ -1,0 +1,19 @@
+[
+ {
+  "nombre": "Digitalización",
+  "pagina": 4,
+  "linea": 226,
+  "filas": 29,
+  "intro": "En la tabla siguiente se exponen los datos obrantes en una empresa sobre los trabajos de digitalización que debe realizar, describiendo sus características principales que deberán ser tenidas en cuenta. En relación con ella deberá responder una serie de cuestiones:",
+  "desde": 22,
+  "hasta": 27,
+  "preguntas": [
+   "2022-EX-P1-022",
+   "2022-EX-P1-023",
+   "2022-EX-P1-024",
+   "2022-EX-P1-025",
+   "2022-EX-P1-026",
+   "2022-EX-P1-027"
+  ]
+ }
+]

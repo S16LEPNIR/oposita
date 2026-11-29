@@ -1,0 +1,156 @@
+[
+ {
+  "id": "2026-L-P1-040",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "45 × 0,92 = 41.4"
+ },
+ {
+  "id": "2026-L-P1-041",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "58 × 1,04 = 60.32"
+ },
+ {
+  "id": "2026-L-P1-042",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "50 × 0,36 = 18"
+ },
+ {
+  "id": "2026-L-P1-043",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "616 × 3/8 = 231"
+ },
+ {
+  "id": "2026-L-P1-044",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "5×3=15; 15×4=60; 60×5=300"
+ },
+ {
+  "id": "2026-L-P1-045",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "÷4 sucesivo: 384, 96, 24, 6"
+ },
+ {
+  "id": "2026-L-P1-046",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "25x − 15 = x → 24x = 15 → x = 0,625"
+ },
+ {
+  "id": "2026-L-P1-047",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "63x − 117 = −x + 1 → 64x = 118 → x = 1,84375"
+ },
+ {
+  "id": "2026-L-P1-048",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "10 − 9x = 4x − 16 → 26 = 13x → x = 2"
+ },
+ {
+  "id": "2026-L-P1-R05",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "5 + 20 = 25 y 20 = 4 × 5"
+ },
+ {
+  "id": "2026-L-P1-049",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "d=22 a=21 c=16 b=15"
+ },
+ {
+  "id": "2026-L-P1-050",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "b=601 a=517 c=355 d=336"
+ },
+ {
+  "id": "2026-L-P1-051",
+  "oficial": "c",
+  "calculada": "c",
+  "ok": true,
+  "detalle": "Cumplen: La temporada de caza, Hija de la fortuna"
+ },
+ {
+  "id": "2026-L-P1-052",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "a=14 c=11 d=10 b=7"
+ },
+ {
+  "id": "2026-L-P1-053",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "b=40 a=33.33 d=30 c=27.27"
+ },
+ {
+  "id": "2026-L-P1-054",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "a=5.38 b=2.99 c=1.61 d=1.12"
+ },
+ {
+  "id": "2026-L-P1-055",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "d=2638 c=2529 b=1385 a=1226"
+ },
+ {
+  "id": "2026-L-P1-056",
+  "oficial": "a",
+  "calculada": "a",
+  "ok": true,
+  "detalle": "a=2.5 c=2.33 d=1.5 b=0.67"
+ },
+ {
+  "id": "2026-L-P1-057",
+  "oficial": "d",
+  "calculada": "d",
+  "ok": true,
+  "detalle": "d=33.14 b=25.74 c=22.43 a=17.01"
+ },
+ {
+  "id": "2026-L-P1-058",
+  "oficial": "c",
+  "calculada": "c",
+  "ok": true,
+  "detalle": "c=0.03 d=0.03 b=0.02 a=0.01"
+ },
+ {
+  "id": "2026-L-P1-059",
+  "oficial": "b",
+  "calculada": "b",
+  "ok": true,
+  "detalle": "Tarragona 2529 / 10281 = 24.6 %"
+ },
+ {
+  "id": "2026-L-P1-060",
+  "oficial": "c",
+  "calculada": "c",
+  "ok": true,
+  "detalle": "A-115 3471 / 10281 = 33.76 %"
+ }
+]

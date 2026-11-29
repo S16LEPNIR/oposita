@@ -1,0 +1,3122 @@
+[
+ {
+  "id": "2026-L-P1-001",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 1,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "La Constitución Española de 1978 fue ratificada por:",
+  "opciones": {
+   "a": "El pueblo español.",
+   "b": "Las Cortes Generales.",
+   "c": "El Rey.",
+   "d": "El Congreso de los Diputados."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-002",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 2,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 8 de la Constitución Española de 1978, las Fuerzas Armadas constituidas por el Ejército de Tierra, la Armada y el Ejército del Aire, tienen como misión:",
+  "opciones": {
+   "a": "Garantizar la soberanía e independencia de España.",
+   "b": "Defender su integridad patrimonial y el ordenamiento constitucional.",
+   "c": "Defender su integridad territorial y el ordenamiento democrático.",
+   "d": "Garantizar la soberanía e individualidad de España."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-003",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 3,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 167.1 de la Constitución Española de 1978, los proyectos de reforma constitucional deberán ser aprobados por:",
+  "opciones": {
+   "a": "Mayoría absoluta de cada una de las Cámaras.",
+   "b": "Una mayoría de dos tercios de ambas Cámaras.",
+   "c": "Una mayoría de dos tercios del Senado y mayoría absoluta del Congreso.",
+   "d": "Una mayoría de tres quintos de cada una de las Cámaras."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-004",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 4,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 57 de la Constitución Española de 1978, las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán:",
+  "opciones": {
+   "a": "Por Ley ordinaria.",
+   "b": "Por Real Decreto del Presidente del Gobierno.",
+   "c": "Por resolución judicial o administrativa.",
+   "d": "Por Ley orgánica."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-005",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 5,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 78 de la Constitución Española de 1978, en cada Cámara habrá una Diputación Permanente compuesta por:",
+  "opciones": {
+   "a": "Un mínimo de 21 miembros.",
+   "b": "21 miembros.",
+   "c": "Un máximo de 21 miembros.",
+   "d": "Un mínimo de 21 miembros y un máximo de 50."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-006",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 6,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 63 de la Constitución Española de 1978, corresponde al Rey declarar la guerra y hacer la paz:",
+  "opciones": {
+   "a": "Previa autorización de la persona titular del Ministerio de Defensa.",
+   "b": "Previa autorización del Presidente del Gobierno.",
+   "c": "Previa autorización del Consejo de Ministros.",
+   "d": "Previa autorización de las Cortes Generales."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-007",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 7,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 123 de la Constitución Española de 1978, el Presidente del Tribunal Supremo será nombrado por:",
+  "opciones": {
+   "a": "El Rey, a propuesta del Consejo General del Poder Judicial.",
+   "b": "El Consejo General del Poder Judicial, a propuesta del Fiscal General del Estado.",
+   "c": "El Rey, a propuesta del presidente del Consejo General del Poder Judicial.",
+   "d": "El presidente del Consejo General del Poder Judicial, a propuesta del Rey."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-008",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 8,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cómo se lleva a cabo el nombramiento de los Secretarios de Estado conforme al artículo 15 de la Ley 50/1997, de 27 de noviembre, del Gobierno?",
+  "opciones": {
+   "a": "Por el Congreso de los Diputados, a propuesta del Presidente del Gobierno.",
+   "b": "Por el Rey, a propuesta del Presidente del Gobierno.",
+   "c": "Por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno o del miembro del Gobierno a cuyo Departamento pertenezcan.",
+   "d": "Por Orden Ministerial, previo conocimiento del Consejo de Ministros."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-009",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 9,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 102 de la Constitución Española de 1978, la responsabilidad criminal del Presidente y de los demás miembros del Gobierno será exigible, en su caso, ante la Sala de lo Penal:",
+  "opciones": {
+   "a": "Del Tribunal Superior de Justicia de Madrid.",
+   "b": "De la Audiencia Nacional.",
+   "c": "Del Tribunal Constitucional.",
+   "d": "Del Tribunal Supremo."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-010",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 10,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es el órgano encargado de estudiar las actuaciones de los órganos competentes de la Administración General del Estado para el cumplimiento de los Objetivos de Desarrollo Sostenible y la Agenda 2030?",
+  "opciones": {
+   "a": "La Conferencia Sectorial para la Agenda 2030.",
+   "b": "El Consejo de Desarrollo Sostenible.",
+   "c": "La Comisión Delegada del Gobierno para la Agenda 2030.",
+   "d": "La Dirección General de la Agenda 2030."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-011",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 11,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cómo se pueden recurrir las resoluciones dictadas en materia de acceso a la información pública conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?",
+  "opciones": {
+   "a": "Mediante recurso de alzada.",
+   "b": "Mediante recurso potestativo de reposición.",
+   "c": "Mediante recurso contencioso administrativo.",
+   "d": "Mediante reclamación previa preceptiva ante el Consejo de Transparencia y Buen Gobierno."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-012",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 12,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale, de entre las siguientes funciones, cuál corresponde a los Ministros, según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+  "opciones": {
+   "a": "Otorgar premios y recompensas propios del Departamento y proponer las que correspondan según sus normas reguladoras.",
+   "b": "Convocar y resolver los concursos de personal funcionario.",
+   "c": "Desempeñar la jefatura superior de todo el personal del Departamento.",
+   "d": "Convocar y resolver pruebas selectivas de personal funcionario y laboral."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-013",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 13,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale la afirmación correcta sobre los Delegados del Gobierno en las Comunidades Autónomas, según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+  "opciones": {
+   "a": "Serán nombrados y separados por Real Decreto del Presidente del Gobierno.",
+   "b": "Son órganos directivos con rango de Subsecretario que dependen orgánicamente del Ministerio competente por razón de la materia.",
+   "c": "Tienen la condición de alto cargo.",
+   "d": "Representan ordinariamente al Estado en el territorio de la respectiva Comunidad Autónoma."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-014",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 14,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale cuál de los siguientes NO es un elemento del Municipio, según lo dispuesto en el artículo 11 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+  "opciones": {
+   "a": "La organización.",
+   "b": "La denominación.",
+   "c": "El territorio.",
+   "d": "La población."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-015",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 15,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale cuál de los siguientes servicios deberá prestarse en todos los Municipios, según lo dispuesto en el artículo 26 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+  "opciones": {
+   "a": "Pavimentación de las vías públicas.",
+   "b": "Tratamiento de residuos.",
+   "c": "Prevención y extinción de incendios.",
+   "d": "Biblioteca pública."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-016",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 16,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale la afirmación correcta sobre el Consejo Europeo, según lo dispuesto en el artículo 15 del Tratado de la Unión Europea:",
+  "opciones": {
+   "a": "Se pronunciará por consenso, excepto cuando los Tratados dispongan otra cosa.",
+   "b": "Elegirá a su Presidente por mayoría cualificada para un mandato de cinco años, que podrá renovarse una sola vez.",
+   "c": "Se reunirá una vez por semestre por convocatoria de su Presidente.",
+   "d": "Estará compuesto por un representante de cada Estado miembro, de rango ministerial."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-017",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 17,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale cuál de los siguientes Estados es miembro de la Unión Europea desde el año 2004:",
+  "opciones": {
+   "a": "Rumanía.",
+   "b": "Suecia.",
+   "c": "Eslovenia.",
+   "d": "Austria."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-018",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 18,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "De conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos iniciados a solicitud del interesado, ¿qué consecuencia produciría el vencimiento del plazo máximo sin haberse notificado resolución expresa?",
+  "opciones": {
+   "a": "Legitimaría al interesado o interesados para entenderla estimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.",
+   "b": "El silencio tendría efecto estimatorio si se trata de un procedimiento relativo al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución.",
+   "c": "Legitimaría al interesado o interesados para entenderla desestimada por silencio administrativo, excepto en los supuestos en los que una norma con rango de ley o una norma de Derecho de la Unión Europea o de Derecho internacional aplicable en España establezcan lo contrario.",
+   "d": "En los casos de estimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-019",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 19,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Para cuál de las siguientes actuaciones requerirán las Administraciones Públicas a los interesados el uso obligatorio de firma, en los términos del artículo 11 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+  "opciones": {
+   "a": "Interponer acciones.",
+   "b": "Formular denuncias.",
+   "c": "Presentar comunicaciones.",
+   "d": "Desistir de derechos."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-020",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 20,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique la respuesta correcta respecto de los efectos de los actos de las Administraciones Públicas sujetos al Derecho Administrativo a que alude el artículo 39 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+  "opciones": {
+   "a": "La eficacia del acto no quedará demorada cuando esté supeditada a su publicación.",
+   "b": "Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando se dicten en sustitución de actos nulos.",
+   "c": "Excepcionalmente, podrá otorgarse eficacia retroactiva a los actos cuando produzcan efectos desfavorables al interesado.",
+   "d": "La eficacia quedará demorada cuando así lo exija el contenido del acto."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-021",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 21,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes infracciones está tipificada como muy grave conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?",
+  "opciones": {
+   "a": "La publicación o utilización indebida de la documentación o información a que tengan o hayan tenido acceso por razón de su cargo o función.",
+   "b": "El abuso de autoridad en el ejercicio del cargo.",
+   "c": "La intervención en un procedimiento administrativo cuando se dé alguna de las causas de abstención legalmente señaladas.",
+   "d": "No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen perjuicio a la Administración o se utilice en provecho propio."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-022",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 22,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de estas materias queda excluida de la obligatoriedad de negociación:",
+  "opciones": {
+   "a": "Los criterios generales sobre ofertas de empleo público.",
+   "b": "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y a la promoción profesional.",
+   "c": "La determinación y aplicación de las retribuciones complementarias de los funcionarios.",
+   "d": "Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-023",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 23,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 87 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, quienes se encuentran en situación de servicios especiales percibirán:",
+  "opciones": {
+   "a": "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento.",
+   "b": "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento.",
+   "c": "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin derecho a percibir los trienios que tengan reconocidos en cada momento.",
+   "d": "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-024",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 24,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 88.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué situación se encuentran los funcionarios transferidos a las Comunidades Autónomas en la función pública en la que se integran?",
+  "opciones": {
+   "a": "Servicios en otras Administraciones Públicas.",
+   "b": "Servicios especiales.",
+   "c": "Servicios en Comunidades Autónomas.",
+   "d": "Servicio activo."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-025",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 25,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 53 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, es un principio ético en la actuación de los empleados públicos:",
+  "opciones": {
+   "a": "Tratar con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.",
+   "b": "Administrar los recursos y bienes públicos con austeridad y no utilizar los mismos en provecho propio o de personas allegadas.",
+   "c": "No aceptar ningún trato de favor o situación que implique privilegio o ventaja injustificada, por parte de personas físicas o entidades privadas.",
+   "d": "Obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán inmediatamente en conocimiento de los órganos de inspección procedentes."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-026",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 26,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale la afirmación correcta en relación con lo establecido en el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público sobre la prescripción de las faltas disciplinarias del personal empleado público:",
+  "opciones": {
+   "a": "Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los seis meses.",
+   "b": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves al año.",
+   "c": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+   "d": "Las infracciones muy graves prescribirán a los tres años, las graves al año y las leves a los tres meses."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-027",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 27,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes NO es una sanción disciplinaria, de conformidad con el artículo 96 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+  "opciones": {
+   "a": "Suspensión firme de funciones.",
+   "b": "Traslado forzoso con cambio de residencia.",
+   "c": "Separación del servicio.",
+   "d": "Deducción proporcional de retribuciones."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-028",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 28,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "El artículo 28 de la Ley 47/2003 de 26 de noviembre, General Presupuestaria establece que los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos Generales del Estado serán confeccionados por:",
+  "opciones": {
+   "a": "El Consejo de Ministros.",
+   "b": "El Ministerio de Hacienda.",
+   "c": "El Ministerio de Economía, Comercio y Empresa.",
+   "d": "Las Cortes Generales."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-029",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 29,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme al artículo 41 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en relación con la clasificación económica de los estados de ingresos se consideran ingresos de capital:",
+  "opciones": {
+   "a": "Las transferencias corrientes.",
+   "b": "Los ingresos patrimoniales.",
+   "c": "Las tasas, precios públicos y otros ingresos.",
+   "d": "La enajenación de inversiones reales."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-030",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 30,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro, salvo que dicha disposición, criterio o práctica puedan justificarse objetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados, se considera:",
+  "opciones": {
+   "a": "Acoso sexual.",
+   "b": "Acoso por razón de sexo.",
+   "c": "Discriminación directa por razón de sexo.",
+   "d": "Discriminación indirecta por razón de sexo."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-031",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 31,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+  "opciones": {
+   "a": "Leitmotib.",
+   "b": "Oaxaqueño.",
+   "c": "Sonámbulo.",
+   "d": "Hortícola."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-032",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 32,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+  "opciones": {
+   "a": "Duermevela.",
+   "b": "Diéresis.",
+   "c": "Exhuberante.",
+   "d": "Viudedad."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-033",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 33,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique cuál de las siguientes palabras contiene un error ortográfico:",
+  "opciones": {
+   "a": "Oriunda.",
+   "b": "Ermitaño.",
+   "c": "Eximio.",
+   "d": "Livido."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-034",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 34,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra TERSO.",
+  "opciones": {
+   "a": "Ingenioso.",
+   "b": "Fino.",
+   "c": "Dulce.",
+   "d": "Rugoso."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-035",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 35,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra ERIAL.",
+  "opciones": {
+   "a": "Páramo.",
+   "b": "Vergel.",
+   "c": "Desierto.",
+   "d": "Descampado."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-036",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 36,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra VENTURA.",
+  "opciones": {
+   "a": "Desdicha.",
+   "b": "Suerte.",
+   "c": "Destino.",
+   "d": "Azar."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-037",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 37,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra DESLAVAZADO.",
+  "opciones": {
+   "a": "Estructurado.",
+   "b": "Insulso.",
+   "c": "Avanzado.",
+   "d": "Atrasado."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-038",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 38,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra HEREJE.",
+  "opciones": {
+   "a": "Ortodoxo.",
+   "b": "Arrepentido.",
+   "c": "Penitente.",
+   "d": "Heterodoxo."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-039",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 39,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el sinónimo o afín de la palabra FANTÁSTICA.",
+  "opciones": {
+   "a": "Tangible.",
+   "b": "Pésima.",
+   "c": "Estupenda.",
+   "d": "Deplorable."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-040",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 40,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Si hay un 8 % de descuento en un producto cuyo precio original es de 45 €, ¿qué importe se pagará una vez aplicado el descuento?",
+  "opciones": {
+   "a": "40,25 €",
+   "b": "41,40 €",
+   "c": "38,72 €",
+   "d": "39,05 €"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-041",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 41,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Hemos estado pagando 58 € al mes por la suscripción a un gimnasio y este mes se incrementa el precio un 4 %. ¿Qué importe pagaremos una vez aplicado el incremento de precio?",
+  "opciones": {
+   "a": "60,90 €",
+   "b": "63,00 €",
+   "c": "61,77 €",
+   "d": "60,32 €"
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-042",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 42,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Tenemos un grupo de 50 personas inscritas en una conferencia, pero sólo asisten el 64 % de los inscritos. ¿Cuántas de las personas inscritas han faltado?",
+  "opciones": {
+   "a": "18.",
+   "b": "32.",
+   "c": "34.",
+   "d": "16."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-043",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 43,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Tenemos que preparar 616 paquetes de bienvenida. El primer día preparamos tres octavos del total de paquetes y el segundo día preparamos dos octavos de total. ¿Cuántos paquetes nos quedan por preparar?",
+  "opciones": {
+   "a": "259.",
+   "b": "231.",
+   "c": "212.",
+   "d": "244."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-044",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 44,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué número continúa la secuencia 5, 3, 15, 4, 60, 5, _?",
+  "opciones": {
+   "a": "300",
+   "b": "320",
+   "c": "280",
+   "d": "340"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-045",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 45,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué número continúa la secuencia 384, 96, 24, _?",
+  "opciones": {
+   "a": "3",
+   "b": "9",
+   "c": "12",
+   "d": "6"
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-046",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 46,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Halla el valor de x en la siguiente ecuación: 5(5x - 3) = x",
+  "opciones": {
+   "a": "1,447",
+   "b": "0,098",
+   "c": "0,916",
+   "d": "0,625"
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-047",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 47,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Halla el valor de x en la siguiente ecuación: 9(7x - 13) = -x + 1",
+  "opciones": {
+   "a": "1,84",
+   "b": "-2,08",
+   "c": "1,55",
+   "d": "8,08"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-048",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 48,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Halla el valor de x en la siguiente ecuación: 10 - 9x = 4(x - 4)",
+  "opciones": {
+   "a": "1",
+   "b": "2",
+   "c": "3",
+   "d": "4"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-049",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 49,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares disponibles?",
+  "opciones": {
+   "a": "Plaza & Janés.",
+   "b": "Destino.",
+   "c": "Alfaguara.",
+   "d": "Santillana."
+  },
+  "correcta": "d",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-050",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 50,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes editoriales acumula un mayor número de préstamos realizados?",
+  "opciones": {
+   "a": "Destino.",
+   "b": "Santillana.",
+   "c": "Anagrama.",
+   "d": "Plaza & Janés."
+  },
+  "correcta": "b",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-051",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 51,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes títulos está publicado en una editorial de Barcelona, en un año posterior a 1998 y cuenta con más de 10 ejemplares disponibles?",
+  "opciones": {
+   "a": "Entre visillos.",
+   "b": "El amante lesbiano.",
+   "c": "Hija de la fortuna.",
+   "d": "Un calor tan cercano."
+  },
+  "correcta": "c",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-052",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 52,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes editoriales acumula un mayor número de ejemplares prestados?",
+  "opciones": {
+   "a": "Plaza & Janés.",
+   "b": "Alfaguara.",
+   "c": "Anagrama.",
+   "d": "Santillana."
+  },
+  "correcta": "a",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-053",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 53,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes títulos tiene un mayor porcentaje de ejemplares prestados con respecto a los disponibles?",
+  "opciones": {
+   "a": "La temporada de caza.",
+   "b": "Aranmanoth.",
+   "c": "El equipaje del viajero.",
+   "d": "Entre visillos."
+  },
+  "correcta": "b",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-054",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 54,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes autores tiene un mayor porcentaje de ejemplares prestados con respecto al total de préstamos realizados?",
+  "opciones": {
+   "a": "Sampedro, José Luis.",
+   "b": "Puértolas, Soledad.",
+   "c": "Marías, Javier.",
+   "d": "Martín Gaite, Carmen."
+  },
+  "correcta": "a",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Préstamos:",
+  "tabla": "Préstamos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-055",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 55,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes oficinas ha realizado un mayor número de kilómetros?",
+  "opciones": {
+   "a": "Zaragoza.",
+   "b": "Valencia.",
+   "c": "Tarragona.",
+   "d": "Bilbao."
+  },
+  "correcta": "d",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-056",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 56,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes departamentos tiene una media mayor de duración en días de sus desplazamientos?",
+  "opciones": {
+   "a": "Técnico.",
+   "b": "Marketing.",
+   "c": "Comercial.",
+   "d": "Administración."
+  },
+  "correcta": "a",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-057",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 57,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes departamentos tiene una media mayor de pago en euros por peaje?",
+  "opciones": {
+   "a": "Comercial.",
+   "b": "Administración.",
+   "c": "Marketing.",
+   "d": "Técnico."
+  },
+  "correcta": "d",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-058",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 58,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes proyectos ha tenido un mayor pago de peajes por kilómetro realizado?",
+  "opciones": {
+   "a": "C-510",
+   "b": "C-491",
+   "c": "A-115",
+   "d": "M-254"
+  },
+  "correcta": "c",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-059",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 59,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es el porcentaje de kilómetros realizados por la oficina de Tarragona con respecto al total de kilómetros realizado por todas las oficinas?",
+  "opciones": {
+   "a": "25,83 %",
+   "b": "24,60 %",
+   "c": "26,11 %",
+   "d": "23,82 %"
+  },
+  "correcta": "b",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-060",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 60,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes es el porcentaje de kilómetros realizados en el proyecto A-115 con respecto al total de kilómetros de todos los proyectos?",
+  "opciones": {
+   "a": "34,51 %",
+   "b": "32,82 %",
+   "c": "33,76 %",
+   "d": "31,68 %"
+  },
+  "correcta": "c",
+  "contexto": "Responda a las siguientes preguntas según la tabla llamada Desplazamientos:",
+  "tabla": "Desplazamientos",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-R01",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 1,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme lo determinado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, se considera infracción muy grave:",
+  "opciones": {
+   "a": "Los actos discriminatorios u omisiones que supongan directa o indirectamente un trato menos favorable a la persona con discapacidad en relación con otra persona que se encuentre en situación análoga o comparable.",
+   "b": "La imposición abusiva de cualquier forma de renuncia total o parcial a los derechos de las personas por motivo de o por razón de su discapacidad, basada en una posición de ventaja.",
+   "c": "Las acciones que deliberadamente generen un grave perjuicio económico o profesional para las personas con discapacidad.",
+   "d": "La coacción, amenaza, represalia ejercida sobre la persona con discapacidad o sobre otras personas físicas o jurídicas, que hayan entablado o pretendan entablar cualquier clase de acción legal, reclamación, denuncia o participen en procedimientos ya iniciados para exigir el cumplimiento del principio de igualdad de oportunidades, así como la tentativa de ejercitar tales actos."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-R02",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 2,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Conforme establece el artículo 240 del Tratado de Funcionamiento de la Unión Europea, en las cuestiones de procedimiento y para la aprobación de su reglamento interno, el Consejo se pronunciará por:",
+  "opciones": {
+   "a": "Consenso.",
+   "b": "Mayoría cualificada.",
+   "c": "Unanimidad.",
+   "d": "Mayoría simple."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-R03",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 3,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique cuál de las siguientes palabras está correctamente escrita:",
+  "opciones": {
+   "a": "Idiosincracia.",
+   "b": "Idiosincrasia.",
+   "c": "Idiocincrasia.",
+   "d": "Idiosincrazia."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-R04",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 4,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique entre las siguientes palabras cuál es el antónimo u opuesto de la palabra PERSPICAZ.",
+  "opciones": {
+   "a": "Obtuso.",
+   "b": "Sutil.",
+   "c": "Abusado.",
+   "d": "Vivo."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P1-R05",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 5,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Indique dos números de los propuestos sabiendo que uno es cuatro veces mayor que el otro y su suma es 25.",
+  "opciones": {
+   "a": "10 y 15.",
+   "b": "5 y 20.",
+   "c": "4 y 21.",
+   "d": "8 y 17."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-001",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 1,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "La función de atención personalizada al ciudadano relativa a facilitarle la orientación y ayuda que precisen en el momento inicial de su visita se denomina, según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano:",
+  "opciones": {
+   "a": "De gestión y recepción.",
+   "b": "De orientación e información.",
+   "c": "De asistencia y orientación.",
+   "d": "De recepción y acogida."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-002",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 2,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuándo y en qué sentido se reformó la Constitución Española de 1978 en garantía de los derechos de las personas con discapacidad para la igualdad real?",
+  "opciones": {
+   "a": "En 2024 y sustituyó el termino minusválido por personas con discapacidad.",
+   "b": "En 2024 y sustituyó el termino disminuidos por personas con discapacidad.",
+   "c": "En 2023 y sustituyó el término minusválido por personas con discapacidad.",
+   "d": "En 2023 y sustituyó el término disminuido por personas con discapacidad."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-003",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 3,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Para qué colectivos de personas con discapacidad recoge expresamente la Constitución Española de 1978 la atención de necesidades específicas?",
+  "opciones": {
+   "a": "Menores de edad y mayores de 65 años.",
+   "b": "Menores de edad y personas con discapacidad superior al 66 %.",
+   "c": "Menores de edad y mujeres.",
+   "d": "Personas con riesgo de exclusión social."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-004",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 4,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, la información administrativa se clasifica en:",
+  "opciones": {
+   "a": "General y particular.",
+   "b": "Pública y privada.",
+   "c": "Ordinaria y extraordinaria.",
+   "d": "Interna y externa."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-005",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 5,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Tal y como indica el Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado, las cartas de servicios y sus posteriores actualizaciones serán aprobadas mediante:",
+  "opciones": {
+   "a": "Resolución del Subsecretario del departamento al que pertenezca el órgano y se publicará en el Boletín Oficial del Estado.",
+   "b": "Resolución del Subsecretario del departamento al que pertenezca el órgano, no será necesaria la publicación en Boletín Oficial del Estado, pero sí se llevarán a cabo las acciones divulgativas más eficaces, garantizando siempre que puedan ser conocidas por los usuarios en todas sus dependencias con atención al público.",
+   "c": "Orden Ministeral del departamento al que pertenezca el órgano y se publicará en el Boletín Oficial del Estado.",
+   "d": "Orden Ministerial del departamento al que pertenezca el órgano sin que sea necesaria la publicacion en el Boletín Oficial del Estado, pero se llevarán a cabo las acciones divulgativas más eficaces, garantizando siempre que puedan ser conocidas por los usuarios en todas sus dependencias con atención al público."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-006",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 6,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, el principio en virtud del cual la sociedad debe permitir que todas las personas con discapacidad tengan las oportunidades y recursos necesarios para participar plenamente en cualquier ámbito de la vida, es el de:",
+  "opciones": {
+   "a": "Inclusión social.",
+   "b": "Accesibilidad universal.",
+   "c": "Diseño universal.",
+   "d": "Transversalidad de las políticas públicas."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-007",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 7,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los registros electrónicos de todas y cada una de las Administraciones deben ser:",
+  "opciones": {
+   "a": "Autónomos.",
+   "b": "Digitalizables.",
+   "c": "Accesibles.",
+   "d": "Interoperables."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-008",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 8,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Entre los principios que el sector público debe respetar en sus actuaciones y relaciones electrónicas regulados en el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, aquel que se define como \"la capacidad de las Administraciones Públicas para que partiendo del conocimiento adquirido del usuario final del servicio, proporcione servicios precumplimentados y se anticipe a las necesidades\", es el principio de:",
+  "opciones": {
+   "a": "Adaptabilidad.",
+   "b": "Accesibilidad.",
+   "c": "Facilidad de uso.",
+   "d": "Personalización y proactividad."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-009",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 9,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué significan las siglas DEHu en el ámbito del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos?",
+  "opciones": {
+   "a": "Dirección Electrónica Habilitada para usuarios.",
+   "b": "Dirección Electrónica Habilitada universal.",
+   "c": "Dirección Electrónica Habilitada única.",
+   "d": "Dirección Electrónica Homologada para usuarios."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-010",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 10,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué quiere decir CSV en el marco del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos?",
+  "opciones": {
+   "a": "Clave Segura de Validación.",
+   "b": "Clave de Seguridad Verificada.",
+   "c": "Código de Seguridad Validado.",
+   "d": "Código Seguro de Verificación."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-011",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 11,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En materia de seguridad informática, ¿qué nombre recibe la técnica que consiste en manipular publicidad en línea con el objetivo de conseguir infectar dispositivos, de manera que, cuando el usuario accede a alguno de esos anuncios instala software malicioso sin ser consciente de ello?",
+  "opciones": {
+   "a": "Crimeware.",
+   "b": "Warshipping.",
+   "c": "Malvertising.",
+   "d": "Spyware."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-012",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 12,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según la ISO/IEC 27000, el conjunto de elementos interrelacionados o interactuantes que utiliza una organización para establecer una política y unos objetivos de seguridad de la información y alcanzar dichos objetivos, basándose en un enfoque de gestión del riesgo y de mejora continua, ¿qué nombre recibe?",
+  "opciones": {
+   "a": "Sistema de Información.",
+   "b": "Sistema de Gestión de la Seguridad de la Información.",
+   "c": "Seguridad de la Información.",
+   "d": "Gestión de Incidentes de Seguridad de la Información."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-013",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 13,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "anulada",
+  "enunciado": "¿Qué es un insider en ciberseguridad?",
+  "opciones": {
+   "a": "Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma intencionada.",
+   "b": "Un insider es una persona que no pertenece a la organización y que provoca un incidente de seguridad de forma accidental.",
+   "c": "Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma intencionada.",
+   "d": "Un insider es una persona perteneciente a la propia organización que provoca un incidente de seguridad de forma accidental."
+  },
+  "correcta": null,
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-014",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 14,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué es el plug and play en el sistema operativo de Windows 11?",
+  "opciones": {
+   "a": "Es un sistema de virtualización que permite ejecutar varios sistemas operativos simultáneamente sin modificar el hardware físico.",
+   "b": "Es un protocolo de seguridad que cifra automáticamente los dispositivos externos antes de que el sistema los reconozca.",
+   "c": "Es la técnica que permite a un sistema informático adaptarse a los cambios de hardware con mínima intervención del usuario, permitiendo agregar o quitar dispositivos sin configuración manual.",
+   "d": "Es una función del sistema que optimiza el rendimiento del procesador al detectar nuevos componentes internos instalados."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-015",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 15,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes estándares de codificación es el más utilizado en los sistemas operativos modernos debido a su capacidad para representar casi todos los idiomas, símbolos y emojis mediante una longitud de bits variable?",
+  "opciones": {
+   "a": "UTF-8 (Unicode)",
+   "b": "ASCII",
+   "c": "EBCDIC",
+   "d": "Sistema Binario Puro"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-016",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 16,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes afirmaciones define correctamente la característica principal del almacenamiento secundario?",
+  "opciones": {
+   "a": "Es una memoria volátil que almacena los datos temporales que el procesador necesita utilizar de manera inmediata.",
+   "b": "Es un soporte de almacenamiento no volátil que permite guardar datos de forma permanente, incluso cuando el dispositivo se apaga.",
+   "c": "Es un tipo de memoria de solo lectura que contiene las instrucciones críticas para el arranque del sistema.",
+   "d": "Es el espacio de almacenamiento temporal ubicado dentro de la CPU para acelerar el procesamiento de cálculos."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-017",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 17,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, ¿cuáles son algunas de las opciones que aparecen en la pantalla de seguridad al presionar la combinación de teclas Ctrl + Alt + Supr?",
+  "opciones": {
+   "a": "Buscar; Cambiar de usuario; Administrador de tareas; Cerrar sesión.",
+   "b": "Configuración; Cambiar de usuario; Administrador de tareas; Cerrar sesión.",
+   "c": "Bloquear; Cambiar de usuario; Cerrar sesión; Administrador de tareas.",
+   "d": "Suspender; Cambiar de usuario; Administrador de tareas; Cerrar sesión."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-018",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 18,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, de las opciones propuestas, ¿qué tareas se pueden realizar desde el Administrador de tareas?",
+  "opciones": {
+   "a": "Finalizar procesos que no responden, monitorizar el uso de CPU/RAM en tiempo real y gestionar las aplicaciones que utiliza el sistema.",
+   "b": "Ajustar la resolución de pantalla, cambiar el brillo de la pantalla integrada y cambiar el tamaño del texto, las aplicaciones y otros elementos.",
+   "c": "Crear carpetas en el Explorador de archivos, editar tareas y crear calendarios.",
+   "d": "Configurar el tiempo de espera para que la pantalla se apague, activar el ahorro de energía y cambiar el plan de rendimiento del procesador."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-019",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 19,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En el panel de Configuración de Windows 11, dentro de la categoría Personalización, si accedemos al apartado de Temas y seleccionamos la opción Configuración de iconos de escritorio, ¿cuáles son los iconos específicos del sistema que podemos activar o desactivar en esta ventana?",
+  "opciones": {
+   "a": "Pantalla, Sonido, Notificaciones, Concentración y Almacenamiento.",
+   "b": "Equipo, Archivos del usuario, Red, Papelera de reciclaje y Panel de control.",
+   "c": "Escritorio, Descargas, Documentos, Imágenes, Música y Vídeos.",
+   "d": "Fondo, Colores, Iluminación dinámica y Pantalla de bloqueo."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-020",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 20,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, accediendo a Inicio > Configuración > Personalización, ¿cuál de las siguientes opciones corresponde específicamente a la configuración de Colores del sistema?",
+  "opciones": {
+   "a": "Activar o desactivar el efecto transparencia, por lo que las ventanas y las superficies aparecen traslúcidas.",
+   "b": "Cambiar los colores que aparecen en Windows y en las aplicaciones, pudiendo elegir entre el modo resaltado y contrastado.",
+   "c": "Habilitar la opción para ajustar automáticamente la temperatura de color de la pantalla según la hora del día, modificando los tonos cálidos y fríos para reducir la fatiga visual.",
+   "d": "Configurar el “Color principal del sistema”, que permite aplicar temas de color para deficiencias visuales y sensibilidad a la luz."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-021",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 21,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, ¿cómo se denomina al elemento de interfaz interactivo y dinámico que funciona como un contenedor visual asociado a una aplicación, diseñado para mostrar información personalizada y gráficos de un vistazo, sin necesidad de abrir el programa completo?",
+  "opciones": {
+   "a": "Barra de tareas.",
+   "b": "Acceso directo.",
+   "c": "Widget.",
+   "d": "Controles XAML."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-022",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 22,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, ¿cuál es la función principal de los escritorios virtuales?",
+  "opciones": {
+   "a": "Ejecutar varios sistemas operativos de manera simultánea sin necesidad de reiniciar el equipo.",
+   "b": "Dividir la pantalla en varias áreas para mostrar distintas aplicaciones al mismo tiempo en un mismo escritorio.",
+   "c": "Crear entornos de trabajo independientes, lo que permiten separar tareas y organizar mejor el trabajo diario.",
+   "d": "Crear perfiles de usuario adicionales con configuraciones y archivos completamente independientes."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-023",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 23,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué nombre recibe la capacidad de un sistema basado en inteligencia artificial para generar contenido original y creativo, como imágenes, texto o música, a partir de un conjunto de datos de entrada?",
+  "opciones": {
+   "a": "RPA (Robotic Process Automation).",
+   "b": "Robotización industrial.",
+   "c": "Automatización inteligente.",
+   "d": "Inteligencia Artificial generativa."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-024",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 24,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes afirmaciones es correcta sobre un archivo en un sistema operativo actual?",
+  "opciones": {
+   "a": "Es un conjunto de información volátil que se pierde al apagar el equipo.",
+   "b": "Se identifica mediante un nombre y puede tener una extensión.",
+   "c": "Solo existe mientras una aplicación está en ejecución.",
+   "d": "No puede organizarse dentro de carpetas."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-025",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 25,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Señale la respuesta correcta sobre el funcionamiento de Microsoft Access 365.",
+  "opciones": {
+   "a": "Una vez borrado un registro, no existe ningún comando para deshacer la operación.",
+   "b": "En una tabla pueden existir dos campos con el mismo nombre.",
+   "c": "La longitud máxima del tipo Texto corto es de 249 caracteres.",
+   "d": "Todas las propiedades de campo están disponibles para todos los tipos de datos posibles."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-026",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 26,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Para utilizar una aplicación diferente a la que tiene asociada el archivo por defecto, ¿cuál es el procedimiento que permite cambiar la aplicación predeterminada para abrir un tipo de archivo específico en Windows 11?",
+  "opciones": {
+   "a": "Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Propiedades”, hacer clic en la pestaña “Personalizar”, en el grupo “Iconos de carpeta” seleccionar “Cambiar icono…” y, por último, “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+   "b": "Hacer clic con el botón derecho sobre el archivo, en el menú seleccionar el comando “Abrir con”, elegir una aplicación propuesta, o en su caso, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+   "c": "Hacer clic en “Inicio”, seleccionar “Configuración”, en el menú lateral izquierdo seleccionar la sección “Aplicaciones”, en el panel principal seleccionar la opción “Configuración avanzada de aplicaciones” y, por último, hacer clic en “Elegir otra aplicación” y seleccionar la aplicación correspondiente.",
+   "d": "Hacer clic en “Inicio”, escribir “Panel de Control”, seleccionar “Opciones del Explorador de archivos”, en la pestaña “General” ir a la sección “Acciones al hacer clic en un elemento”, seleccionar “Elegir otra aplicación” y seleccionar la aplicación correspondiente."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-027",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 27,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Windows 11, al hacer clic en el botón Inicio, seleccionar Configuración, entrar en el apartado Sistema y acceder a la sección Almacenamiento, ¿cuáles son las cuatro categorías de Recomendaciones de limpieza que ofrece el sistema?",
+  "opciones": {
+   "a": "Archivos residuales, copias de seguridad sin usar, archivos sincronizados a la nube, aplicaciones sin usar.",
+   "b": "Archivos residuales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar.",
+   "c": "Archivos temporales, archivos duplicados, archivos sincronizados a la nube, aplicaciones en segundo plano.",
+   "d": "Archivos temporales, archivos grandes o sin usar, archivos sincronizados a la nube, aplicaciones sin usar."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-028",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 28,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En una combinación de correspondencia en Microsoft Word 365 se requiere que una carta muestre el texto \"Vencido\" solo si la fecha actual es posterior a la fecha de pago. ¿Qué regla es la más adecuada?",
+  "opciones": {
+   "a": "Siguiente registro si",
+   "b": "Si... Entonces... Sino",
+   "c": "Saltar registro si",
+   "d": "Rellenar"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-029",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 29,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Word 365 configurado en español, ¿qué acción se realiza al presionar la combinación de teclas CTRL + B dentro de un documento?",
+  "opciones": {
+   "a": "Se abre el cuadro de diálogo “Buscar y reemplazar”.",
+   "b": "Abre el panel de tareas de Navegación para buscar en el contenido del documento.",
+   "c": "Se guarda el documento con un nuevo nombre.",
+   "d": "Se inserta una nota al pie."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-030",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 30,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué sucede en Microsoft Word 365 al escribir =rand() en una línea en blanco y presionar la tecla Enter?",
+  "opciones": {
+   "a": "Se insertan números aleatorios en el documento.",
+   "b": "No ocurre nada, ya que Word no permite el uso de funciones.",
+   "c": "Se genera automáticamente texto de relleno compuesto por párrafos predefinidos.",
+   "d": "Se abre un cuadro de diálogo para configurar opciones avanzadas de texto."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-031",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 31,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes acciones mejora la accesibilidad en Microsoft Word 365?",
+  "opciones": {
+   "a": "Agregar texto alternativo a las imágenes y objetos visuales.",
+   "b": "Utilizar tablas para organizar el contenido.",
+   "c": "Escribir la URL completa de una página web en el documento.",
+   "d": "Utilizar colores sin contraste en el texto."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-032",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 32,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En una hoja de Microsoft Excel 365, donde la Columna A es Fecha, Columna B es Concepto, Columna C es Importe, ¿qué valores se sumarán si se utiliza la siguiente fórmula? =SUMAR.SI.CONJUNTO(C2:C6;B2:B6;\"Nómina\";C2:C6;\">2000\";A2:A6;\">=01/01/2025\";A2:A6;\"<=31/12/2025\")",
+  "opciones": {
+   "a": "Sumará los importes mayores a 2.000 € del año 2025, siempre que la celda de concepto contenga el texto “Nómina”, aunque no coincida exactamente.",
+   "b": "Sumará los importes de nómina del año 2025 y, además, los importes superiores a 2.000 € de otros conceptos distintos de nómina.",
+   "c": "No devolverá ningún resultado, ya que el rango de suma y uno de los rangos de criterio son el mismo, lo cual provoca un error.",
+   "d": "Sumará los importes correspondientes a nóminas con importe superior a 2.000 € y cuyas fechas estén comprendidas en el año 2025."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-033",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 33,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "La función en Microsoft Excel 365 que comprueba si la entrada coincide con el patrón y devuelve VERDADERO o FALSO se denomina:",
+  "opciones": {
+   "a": "ENCONTRAR",
+   "b": "REGEXPRUEBA",
+   "c": "COINCIDIRX",
+   "d": "ESTEXTO"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-034",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 34,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿En qué situación de las propuestas, Microsoft Excel 365 mostraría el símbolo ##### en una celda?",
+  "opciones": {
+   "a": "Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.",
+   "b": "Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos no puede encontrar esas referencias.",
+   "c": "Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.",
+   "d": "Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen información no numérica."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-035",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 35,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes opciones contiene una función válida de Microsoft Excel 365 diseñada para realizar búsquedas avanzadas?",
+  "opciones": {
+   "a": "BUSCARV2",
+   "b": "BUSCARMATRIZ",
+   "c": "BUSCARX",
+   "d": "BUSCARAVANZADO"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-036",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 36,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 0,758 con formato general, se aplica el formato porcentaje y se reducen los decimales a cero, ¿qué contenido se mostrará visualmente en la celda?",
+  "opciones": {
+   "a": "75 %",
+   "b": "0,76 %",
+   "c": "76 %",
+   "d": "1 %"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-037",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 37,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?",
+  "opciones": {
+   "a": "01/01/1900",
+   "b": "01/01/1990",
+   "c": "01/01/0001",
+   "d": "1 de enero de 2026"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-038",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 38,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Para importar un archivo HTML en Microsoft Access 365 desde la pestaña Datos externos, ¿cuál de las siguientes opciones de menú se debe utilizar?",
+  "opciones": {
+   "a": "De un archivo.",
+   "b": "De una base de datos.",
+   "c": "De servicios en línea.",
+   "d": "De otros orígenes."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-039",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 39,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Los formularios en Microsoft Access 365 tienen varios modos o vistas a los que se accede desde el botón Ver de la pestaña Inicio. ¿Cuáles son estas vistas?",
+  "opciones": {
+   "a": "Borrador, Formulario e Impresión.",
+   "b": "Edición, Diseño y Presentación.",
+   "c": "Diseño, Formulario y Presentación.",
+   "d": "Hoja de datos, Formulario y Diseño."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-040",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 40,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En un formulario de Microsoft Access 365, ¿cómo se llama la vista que introduce, modifica o accede a la información almacenada en la base de datos?",
+  "opciones": {
+   "a": "Diseño.",
+   "b": "Presentación.",
+   "c": "Formulario.",
+   "d": "Edición."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-041",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 41,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En la vista Diseño de una consulta de Microsoft Access 365 sobre una tabla de contratos, se desea filtrar los registros para mostrar únicamente los de “Suministros” cuya fecha de adjudicación sea posterior al 01/01/2025. ¿Cómo deben configurarse correctamente los criterios?",
+  "opciones": {
+   "a": "En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir >#01/01/2025#",
+   "b": "En la fila criterios del campo ‘tipo de contrato’ escribir [Suministros] y en la misma fila del campo ‘Fecha de adjudicación’ escribir >=01/01/2025=",
+   "c": "En la fila criterios del campo ‘tipo de contrato’ escribir *Suministros* y en la misma fila del campo ‘Fecha de adjudicación’ escribir >{01/01/2025}",
+   "d": "En la fila criterios del campo ‘tipo de contrato’ escribir “Suministros” y en la misma fila del campo ‘Fecha de adjudicación’ escribir <#01/01/2025#"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-042",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 42,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Access 365, ¿qué nombre recibe la propiedad de campo que contiene el mensaje asociado a la infracción de la Regla de validación?",
+  "opciones": {
+   "a": "Valor de validación.",
+   "b": "Título de validación.",
+   "c": "Máscara de validación.",
+   "d": "Texto de validación."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-043",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 43,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Outlook 365 versión escritorio, ¿qué función permite programar el envío de un correo electrónico para que se remita en una fecha y hora específicas, en lugar de enviarse inmediatamente?",
+  "opciones": {
+   "a": "Crear una regla de envío diferido desde la pestaña Inicio > Reglas > Administrar reglas y alertas, aplicable a todos los mensajes salientes de forma global.",
+   "b": "Acceder a la pestaña Insertar > Programar envío y definir el intervalo de tiempo antes de redactar el cuerpo del mensaje.",
+   "c": "Seleccionar la pestaña Opciones, en el grupo Más Opciones, hacer clic en el botón \"Retrasar entrega\", y configurar la opción \"No entregar antes de\" con la fecha y hora deseadas.",
+   "d": "Guardar el correo en la carpeta de Borradores y configurar una tarea de sincronización programada en el menú Archivo."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-044",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 44,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Outlook 365, ¿es posible cancelar el envío de un correo electrónico inmediatamente después de haber pulsado el botón Enviar?",
+  "opciones": {
+   "a": "Sí, utilizando la función \"Recuperar este mensaje\", pero se recupera solo cuando ambos usuarios tengan cuentas de Microsoft 365 en la misma organización y que el destinatario aún no haya abierto el correo.",
+   "b": "Sí, siempre que se active la función \"Deshacer envío\" en los ajustes, lo cual permite borrar el rastro del mensaje en el servidor del destinatario sin excepciones durante los primeros 30 segundos.",
+   "c": "Sí, mediante la opción \"Anular entrega\", que requiere instalar un plug-in de administración avanzada en el equipo del remitente para habilitar la eliminación del mensaje en servidores externos.",
+   "d": "No, una vez que el botón \"Enviar\" es pulsado, el protocolo SMTP impide cualquier modificación o eliminación en el buzón de destino por razones de integridad y seguridad."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-045",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 45,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Outlook 365, al redactar un nuevo mensaje y acceder a las opciones del menú Cifrar (dentro de la pestaña Opciones), ¿cuál es una de las opciones disponibles para restringir las acciones del destinatario sobre el correo?",
+  "opciones": {
+   "a": "No imprimir.",
+   "b": "No reenviar.",
+   "c": "No copiar texto.",
+   "d": "No imprimir pantalla."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-046",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 46,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En el calendario de Microsoft Outlook 365, ¿cuál es una de las utilidades principales del Asistente para programación al organizar una convocatoria de reunión en la misma organización?",
+  "opciones": {
+   "a": "Enviar de forma automatizada las invitaciones a todos los contactos de la organización sin necesidad de seleccionarlos manualmente.",
+   "b": "Permitir visualizar fácilmente la disponibilidad de los asistentes para elegir una fecha y encontrar un intervalo horario compatible con todos los participantes.",
+   "c": "Bloquear las franjas horarias en los calendarios de los invitados sin necesidad de conformidad.",
+   "d": "Configurar de forma automática el patrón de periodicidad diaria para convertir cualquier cita puntual en una reunión recurrente."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-047",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 47,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Outlook 365, al realizar una mención en el cuerpo de un correo electrónico escribiendo el símbolo @ seguido del nombre del usuario de la misma organización, ¿qué acción ejecuta el sistema automáticamente si el contacto mencionado no estaba incluido previamente como destinatario?",
+  "opciones": {
+   "a": "Resalta el nombre de la persona en el cuerpo y añade automáticamente su dirección al campo “Para”.",
+   "b": "Únicamente resalta el nombre de la persona en el cuerpo del mensaje para dar énfasis visual.",
+   "c": "Inserta el nombre en el cuerpo del mensaje y añade a la persona en el campo de copia carbón (CC).",
+   "d": "Resalta el nombre, añade a la persona como destinataria y marca el mensaje con “Importancia alta” por defecto."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-048",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 48,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Qué nombre recibe una conexión segura entre redes utilizando Internet como medio de conexión, gracias a la encriptación de todos los datos que se envían y a la ocultación de datos?",
+  "opciones": {
+   "a": "Enrutador.",
+   "b": "Red Privada Virtual.",
+   "c": "Punto de acceso.",
+   "d": "Modo avión."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-049",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 49,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes opciones define al sistema de nombres de dominio (DNS) en Internet?",
+  "opciones": {
+   "a": "Es un protocolo estándar del sector que asigna nombres de dominio a direcciones IP, lo que permite la resolución de nombres para ordenadores y usuarios.",
+   "b": "Es el software encargado de asignar automáticamente direcciones IP únicas que identifiquen a cualquier dispositivo que se conecte a nuestra red.",
+   "c": "Es el complemento necesario para que la dirección IP sirva realmente para identificar un dispositivo en una red.",
+   "d": "Es el hardware que permite conectarnos a la red. Puede ser una tarjeta inalámbrica, un adaptador Bluetooth, el conector para red cableada o todos según el tipo de dispositivo."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-050",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 50,
+   "reserva": false
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es la función principal de un servidor DHCP en una red local?",
+  "opciones": {
+   "a": "Traducir nombres de dominio legibles en direcciones IP numéricas.",
+   "b": "Filtrar el tráfico malicioso proveniente de Internet.",
+   "c": "Almacenar páginas web para que carguen más rápido.",
+   "d": "Asignar automáticamente direcciones IP dinámicas a los dispositivos que se conectan."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-R01",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 1,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Si en la carpeta Descargas del Explorador de archivos de Windows 11, se aplica una configuración de vista agrupada por Tipo y ordenada por Fecha de modificación, de forma Ascendente, ¿cuál de los siguientes elementos aparecería en la primera posición de la lista?",
+  "opciones": {
+   "a": "Confirmacion_Vuelo.msg (modificado el 05/11/2025)",
+   "b": "Backup_informes.zip (modificado el 01/12/2024)",
+   "c": "Acta_Reunion.docx (modificado el 10/01/2026)",
+   "d": "Instalador_Chrome.exe (modificado el 15/01/2025)"
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-R02",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 2,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "En Microsoft Excel 365, si se produce un cierre inesperado del programa o el usuario olvida guardar un libro nuevo antes de cerrar, ¿es posible recuperar dicho archivo?",
+  "opciones": {
+   "a": "Sí, el programa guarda cada cambio de forma permanente automáticamente, aunque el archivo nunca se haya guardado.",
+   "b": "Sí, Excel guarda copias temporales automáticamente que se pueden recuperar desde el menú Archivo > Información > Administrar libro.",
+   "c": "Sí, solo si el archivo estaba guardado previamente en un pendrive o disco externo.",
+   "d": "No, si no se pulsó el botón \"Guardar\" antes de cerrar, toda la información se pierde sin posibilidad de recuperarla."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-R03",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 3,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es la función principal de Microsoft To Do dentro del ecosistema de Microsoft 365?",
+  "opciones": {
+   "a": "Diseñar diapositivas interactivas y presentaciones profesionales.",
+   "b": "Organizar tareas diarias y gestionar el tiempo de forma eficiente mediante listas personalizables y sincronizadas.",
+   "c": "Realizar cálculos estadísticos avanzados y gestionar bases de datos relacionales.",
+   "d": "Almacenar archivos en la nube en complemento de OneDrive."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-R04",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 4,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "Según el Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública, la gestión del Centro de Información Administrativa es una función atribuida a:",
+  "opciones": {
+   "a": "La Dirección General de la Función Pública.",
+   "b": "La Dirección General de Gobernanza Pública.",
+   "c": "La Dirección General del Dato.",
+   "d": "La Dirección General de Digitalización e Inteligencia Artificial."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2026-L-P2-R05",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2026,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 5,
+   "reserva": true
+  },
+  "plantilla": "definitiva",
+  "estado": "vigente",
+  "enunciado": "La actualización de las cartas de servicios en la Administración General del Estado, según el Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado, debe hacerse en cualquier caso cada:",
+  "opciones": {
+   "a": "Dos años.",
+   "b": "Tres años.",
+   "c": "Cuatro años.",
+   "d": "Cinco años."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ }
+]

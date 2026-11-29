@@ -1,0 +1,106 @@
+/* ———————————————— Base ———————————————— */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+html { -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font: 400 var(--t-base)/1.5 var(--f-texto);
+  font-feature-settings: 'cv11', 'ss01';
+  overflow: hidden;
+  transition: background-color 600ms var(--ease-suave), color 600ms var(--ease-suave);
+}
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:disabled { cursor: default; }
+:focus { outline: none; }
+:focus-visible { outline: 2.5px solid var(--primario); outline-offset: 3px; border-radius: 12px; }
+img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+h1, h2, h3 { margin: 0; font-family: var(--f-titulo); font-weight: 600; letter-spacing: -0.01em; }
+p { margin: 0; }
+.oculto-visual { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+svg.lucide { width: 1em; height: 1em; stroke-width: 1.8; flex: none; }
+
+#app { position: fixed; inset: 0; z-index: 1; }
+#capa-modal { position: fixed; inset: 0; z-index: 50; pointer-events: none; }
+#capa-modal > * { pointer-events: auto; }
+
+/* ———————————————— Aurora ———————————————— */
+#aurora { position: fixed; inset: -10%; z-index: 0; pointer-events: none; opacity: var(--aurora-opacidad); transition: opacity 800ms var(--ease-suave); }
+#aurora .mancha { position: absolute; width: 62vmax; height: 62vmax; border-radius: 50%; will-change: transform; }
+#aurora .m1 { background: radial-gradient(closest-side, var(--aurora-1) 0%, color-mix(in srgb, var(--aurora-1) 60%, transparent) 28%, color-mix(in srgb, var(--aurora-1) 26%, transparent) 55%, color-mix(in srgb, var(--aurora-1) 8%, transparent) 78%, transparent 100%); top: -18%; left: -12%; animation: deriva1 52s ease-in-out infinite alternate; }
+#aurora .m2 { background: radial-gradient(closest-side, var(--aurora-2) 0%, color-mix(in srgb, var(--aurora-2) 60%, transparent) 28%, color-mix(in srgb, var(--aurora-2) 26%, transparent) 55%, color-mix(in srgb, var(--aurora-2) 8%, transparent) 78%, transparent 100%); top: 30%; left: 48%; animation: deriva2 44s ease-in-out infinite alternate; }
+#aurora .m3 { background: radial-gradient(closest-side, var(--aurora-3) 0%, color-mix(in srgb, var(--aurora-3) 60%, transparent) 28%, color-mix(in srgb, var(--aurora-3) 26%, transparent) 55%, color-mix(in srgb, var(--aurora-3) 8%, transparent) 78%, transparent 100%); top: 45%; left: -18%; animation: deriva3 58s ease-in-out infinite alternate; }
+#aurora .m4 { background: radial-gradient(closest-side, var(--aurora-4) 0%, color-mix(in srgb, var(--aurora-4) 60%, transparent) 28%, color-mix(in srgb, var(--aurora-4) 26%, transparent) 55%, color-mix(in srgb, var(--aurora-4) 8%, transparent) 78%, transparent 100%); top: -24%; left: 44%; animation: deriva4 40s ease-in-out infinite alternate; }
+@keyframes deriva1 { to { transform: translate(18vw, 22vh) scale(1.12); } }
+@keyframes deriva2 { to { transform: translate(-24vw, -16vh) scale(.9); } }
+@keyframes deriva3 { to { transform: translate(26vw, -20vh) scale(1.08); } }
+@keyframes deriva4 { to { transform: translate(-14vw, 26vh) scale(1.15); } }
+[data-efectos="reducidos"] #aurora .mancha { animation: none; }
+[data-efectos="reducidos"] #aurora { opacity: calc(var(--aurora-opacidad) * .7); }
+@media (prefers-reduced-motion: reduce) { #aurora .mancha { animation: none; } }
+
+/* ———————————————— Cristal (liquid glass) ————————————————
+   Capas: fondo translúcido + backdrop blur/saturación (+ refracción SVG en Chromium)
+   + borde especular (::before con máscara) + brillo interior que sigue al puntero (::after). */
+.cristal {
+  position: relative;
+  isolation: isolate;
+  background: var(--cristal-fondo);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  backdrop-filter: blur(24px) saturate(160%);
+  border-radius: var(--r-panel);
+  box-shadow: var(--cristal-sombra), inset 0 1px 0 var(--cristal-brillo), inset 0 -1px 0 var(--cristal-borde-bajo);
+}
+.cristal.refraccion { backdrop-filter: var(--refraccion, none) blur(20px) saturate(165%); }
+.cristal::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none; z-index: 2;
+  background: linear-gradient(var(--brillo-angulo, 140deg), var(--cristal-borde) 0%, rgba(255,255,255,.08) 38%, rgba(255,255,255,0) 55%, var(--cristal-borde-bajo) 78%, var(--cristal-borde) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+.cristal::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 1;
+  background:
+    radial-gradient(120% 60% at var(--px, 20%) var(--py, 0%), rgba(255,255,255,.22), transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,.10), transparent 30%);
+  mix-blend-mode: soft-light;
+  opacity: .9;
+  transition: background 120ms linear;
+}
+[data-modo="oscuro"] .cristal::after { opacity: .55; }
+.cristal > * { position: relative; z-index: 3; }
+[data-efectos="reducidos"] .cristal { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--cristal-fondo-fuerte); }
+[data-efectos="reducidos"] .cristal::after { display: none; }
+
+/* ———————————————— Botones ———————————————— */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  height: 52px; padding: 0 28px; border-radius: var(--r-pildora);
+  font: 600 16px/1 var(--f-titulo); letter-spacing: .005em;
+  transition: transform var(--d-corta) var(--ease-suave), background-color var(--d-media) var(--ease-suave), box-shadow var(--d-media) var(--ease-suave), opacity var(--d-media);
+  user-select: none; white-space: nowrap;
+}
+.btn:active { transform: scale(.97); }
+.btn-principal { background: var(--boton); color: var(--boton-texto); box-shadow: 0 8px 22px -8px color-mix(in srgb, var(--boton) 70%, transparent); }
+.btn-principal:hover { box-shadow: 0 12px 28px -8px color-mix(in srgb, var(--boton) 80%, transparent); transform: translateY(-1px); }
+.btn-secundario { background: var(--cristal-fondo-fuerte); color: var(--texto); box-shadow: inset 0 0 0 1px var(--linea-fuerte); }
+.btn-secundario:hover { background: var(--superficie); }
+.btn-fantasma { height: 40px; padding: 0 16px; font: 500 14px/1 var(--f-texto); color: var(--texto-suave); border-radius: var(--r-pildora); }
+.btn-fantasma:hover { color: var(--texto); background: var(--hundido); }
+.btn-icono {
+  width: 46px; height: 46px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 20px; color: var(--texto);
+  transition: transform var(--d-corta) var(--ease-suave), background-color var(--d-media);
+}
+.btn-icono:hover { background: var(--hundido); }
+.btn-icono:active { transform: scale(.92); }
+
+.kbd { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 6px; font: 600 11px/1 var(--f-texto); color: var(--texto-suave); box-shadow: inset 0 0 0 1px var(--linea-fuerte); }
+
+/* ———————————————— Escenas ———————————————— */
+.escena { position: absolute; inset: 0; display: grid; }
+.etiqueta { font: 600 12px/1 var(--f-titulo); letter-spacing: .08em; text-transform: uppercase; color: var(--texto-suave); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; }
+}

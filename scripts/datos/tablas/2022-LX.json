@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Digitalización",
+  "pagina": 6,
+  "linea": 423,
+  "filas": 29,
+  "intro": "En la tabla siguiente se exponen los datos obrantes en una empresa sobre los trabajos de digitalización que debe realizar, describiendo sus características principales que deberán ser tenidas en cuenta. En relación con ella deberá responder una serie de cuestiones:",
+  "desde": 46,
+  "hasta": 51,
+  "preguntas": [
+   "2022-LX-P1-046",
+   "2022-LX-P1-047",
+   "2022-LX-P1-048",
+   "2022-LX-P1-049",
+   "2022-LX-P1-050",
+   "2022-LX-P1-051"
+  ]
+ },
+ {
+  "nombre": "Excursiones",
+  "pagina": 7,
+  "linea": 522,
+  "filas": 11,
+  "intro": "En la siguiente tabla se ofrecen los datos económicos de una empresa en cuanto al número de turistas y al número de distintos tipos de excursiones realizadas en diversos meses del año de actividad. Suponiendo que, para los siguientes meses, cada turista ha realizado los tres tipos de excursiones (temáticas, autobús y barco), responda a las preguntas realizadas en base a estos datos:",
+  "desde": 55,
+  "hasta": 60,
+  "preguntas": [
+   "2022-LX-P1-055",
+   "2022-LX-P1-056",
+   "2022-LX-P1-057",
+   "2022-LX-P1-058",
+   "2022-LX-P1-059",
+   "2022-LX-P1-060"
+  ]
+ }
+]

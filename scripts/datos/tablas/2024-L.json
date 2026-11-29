@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Biblioteca",
+  "pagina": 6,
+  "linea": 350,
+  "filas": 12,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2024-L-P1-049",
+   "2024-L-P1-050",
+   "2024-L-P1-051",
+   "2024-L-P1-052",
+   "2024-L-P1-053",
+   "2024-L-P1-054"
+  ]
+ },
+ {
+  "nombre": "Laboratorios",
+  "pagina": 7,
+  "linea": null,
+  "filas": 0,
+  "intro": null,
+  "desde": null,
+  "hasta": null,
+  "preguntas": [
+   "2024-L-P1-055",
+   "2024-L-P1-056",
+   "2024-L-P1-057",
+   "2024-L-P1-058",
+   "2024-L-P1-059",
+   "2024-L-P1-060"
+  ]
+ }
+]

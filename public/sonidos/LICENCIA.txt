@@ -1,0 +1,12 @@
+Efectos de sonido de Kenney (www.kenney.nl), packs "Interface Sounds", "UI Audio" y "Casino Audio".
+Licencia: Creative Commons Zero (CC0) - dominio público. http://creativecommons.org/publicdomain/zero/1.0/
+Origen de cada archivo:
+  acierto.mp3   <- interface-sounds/confirmation_002.ogg
+  fallo.mp3     <- interface-sounds/error_006.ogg
+  voltear.mp3   <- casino-audio/card-fan-1.ogg
+  deslizar.mp3  <- casino-audio/card-slide-3.ogg
+  rebobinar.mp3 <- casino-audio/card-fan-1.ogg (invertido)
+  objetivo.mp3  <- interface-sounds/confirmation_004.ogg
+  clic.mp3      <- interface-sounds/select_002.ogg
+  carta.mp3     <- casino-audio/card-place-1.ogg
+Todos ajustados en volumen de pico con ffmpeg (filtro volume).

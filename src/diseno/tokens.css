@@ -1,0 +1,103 @@
+/* ————————————————————————————————————————————————
+   Tokens de diseño — 3 paletas × claro/oscuro (especificación §9.2)
+   Nunca blanco puro ni negro puro.
+   ———————————————————————————————————————————————— */
+:root {
+  /* Tipografía */
+  --f-titulo: 'Poppins', system-ui, sans-serif;
+  --f-texto: 'Inter', system-ui, sans-serif;
+  --t-enunciado: 22px;
+  --t-opcion: 17px;
+  --t-base: 15px;
+
+  /* Formas */
+  --r-carta: 28px;
+  --r-panel: 24px;
+  --r-bloque: 18px;
+  --r-pildora: 999px;
+
+  /* Espaciado (escala de 4) */
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 20px; --e6: 24px; --e8: 32px; --e10: 40px; --e12: 48px;
+
+  /* Movimiento */
+  --ease-suave: cubic-bezier(.22, .8, .24, 1);
+  --ease-salto: cubic-bezier(.34, 1.56, .64, 1);
+  --d-corta: 180ms;
+  --d-media: 320ms;
+
+  /* Aurora (constante en todas las paletas) */
+  --aurora-1: #FF8A5B; --aurora-2: #F7A1C4; --aurora-3: #8FB8F0; --aurora-4: #B9AEFF;
+
+  /* Estados (iguales en las tres paletas) */
+  --acierto: #B8E05A;
+  --acierto-tinta: #3E5A0E;
+  --fallo: #F2785C;
+  --fallo-tinta: #7A2512;
+  --aviso: #F5B841;
+}
+
+[data-tamano="S"] { --t-enunciado: 19px; --t-opcion: 15.5px; --t-base: 14px; }
+[data-tamano="L"] { --t-enunciado: 26px; --t-opcion: 19px; --t-base: 16.5px; }
+
+/* —— Lavanda —— */
+[data-paleta="lavanda"][data-modo="claro"] {
+  --fondo: #F3F1FA; --superficie: #FFFDFB; --carta: #FFF9F0; --texto: #1E1B2E; --texto-suave: #5E5A73;
+  --primario: #8B7CF6; --primario-suave: #E7E3FD; --boton: #1E1B2E; --boton-texto: #FFFDFB;
+}
+[data-paleta="lavanda"][data-modo="oscuro"] {
+  --fondo: #15141C; --superficie: #1F1E29; --carta: #2A2836; --texto: #ECEAF5; --texto-suave: #A7A3BA;
+  --primario: #A194FF; --primario-suave: #2D2A45; --boton: #A194FF; --boton-texto: #15141C;
+}
+/* —— Salvia —— */
+[data-paleta="salvia"][data-modo="claro"] {
+  --fondo: #F1F5F1; --superficie: #FDFEFC; --carta: #FFF9F0; --texto: #1B2620; --texto-suave: #56685D;
+  --primario: #5FAF8C; --primario-suave: #DDEFE5; --boton: #1B2620; --boton-texto: #FDFEFC;
+}
+[data-paleta="salvia"][data-modo="oscuro"] {
+  --fondo: #121714; --superficie: #1C221E; --carta: #26302A; --texto: #E6EFE9; --texto-suave: #9FB3A6;
+  --primario: #7CCAA6; --primario-suave: #243A2F; --boton: #7CCAA6; --boton-texto: #121714;
+}
+/* —— Arena —— */
+[data-paleta="arena"][data-modo="claro"] {
+  --fondo: #F8F4EC; --superficie: #FFFCF6; --carta: #FFF9F0; --texto: #2A2418; --texto-suave: #6E6452;
+  --primario: #C08A4E; --primario-suave: #F3E5D1; --boton: #2A2418; --boton-texto: #FFFCF6;
+}
+[data-paleta="arena"][data-modo="oscuro"] {
+  --fondo: #181612; --superficie: #23201A; --carta: #2E2A22; --texto: #F1EBDD; --texto-suave: #B8AD97;
+  --primario: #D9A56A; --primario-suave: #3A3022; --boton: #D9A56A; --boton-texto: #181612;
+}
+
+[data-modo="oscuro"] {
+  --acierto: #C6EB6E; --acierto-tinta: #C6EB6E;
+  --fallo: #FF8E74; --fallo-tinta: #FF8E74;
+  color-scheme: dark;
+}
+[data-modo="claro"] { color-scheme: light; }
+
+/* —— Cristal (liquid glass) —— */
+[data-modo="claro"] {
+  --cristal-fondo: rgba(255, 253, 251, 0.42);
+  --cristal-fondo-fuerte: rgba(255, 253, 251, 0.66);
+  --cristal-borde: rgba(255, 255, 255, 0.85);
+  --cristal-borde-bajo: rgba(255, 255, 255, 0.25);
+  --cristal-brillo: rgba(255, 255, 255, 0.9);
+  --cristal-sombra: 0 1px 1px rgba(30, 27, 46, .04), 0 10px 30px -6px rgba(30, 27, 46, .14), 0 30px 60px -20px rgba(30, 27, 46, .12);
+  --sombra-carta: 0 2px 4px rgba(30, 27, 46, .05), 0 18px 40px -12px rgba(30, 27, 46, .22), 0 40px 80px -30px rgba(30, 27, 46, .18);
+  --aurora-opacidad: .55;
+  --linea: rgba(30, 27, 46, .08);
+  --linea-fuerte: rgba(30, 27, 46, .14);
+  --hundido: rgba(30, 27, 46, .07);
+}
+[data-modo="oscuro"] {
+  --cristal-fondo: rgba(42, 40, 54, 0.38);
+  --cristal-fondo-fuerte: rgba(36, 34, 48, 0.72);
+  --cristal-borde: rgba(255, 255, 255, 0.22);
+  --cristal-borde-bajo: rgba(255, 255, 255, 0.04);
+  --cristal-brillo: rgba(255, 255, 255, 0.35);
+  --cristal-sombra: 0 1px 1px rgba(0, 0, 0, .2), 0 12px 32px -8px rgba(0, 0, 0, .55), 0 30px 70px -24px rgba(0, 0, 0, .5);
+  --sombra-carta: 0 2px 6px rgba(0, 0, 0, .3), 0 22px 48px -14px rgba(0, 0, 0, .6), 0 50px 90px -30px rgba(0, 0, 0, .55);
+  --aurora-opacidad: .30;
+  --linea: rgba(255, 255, 255, .08);
+  --linea-fuerte: rgba(255, 255, 255, .14);
+  --hundido: rgba(0, 0, 0, .28);
+}

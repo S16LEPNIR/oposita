@@ -1,0 +1,16 @@
+# Dependencias y compilaciones
+node_modules/
+dist/
+web/
+
+# Material pesado o de uso local (no se publica)
+_material_original/
+herramientas/
+voces para subir/
+recursos/
+*.mp4
+
+# Configuración local
+.claude/
+*.log
+.env*

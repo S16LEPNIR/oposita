@@ -1,0 +1,34 @@
+/* Calendario (§8.6): mapa de calor mensual */
+.cal { margin-top: 14px; display: grid; gap: 12px; }
+.cal-cabecera { display: flex; align-items: center; justify-content: space-between; }
+.cal-cabecera b { font: 700 19px/1 var(--f-titulo); }
+.cal-cabecera .btn-icono:disabled { opacity: .3; cursor: default; }
+.cal-resumen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.cal-resumen div { padding: 10px 12px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--linea-fuerte); }
+.cal-resumen span { display: block; font-size: 12px; color: var(--texto-suave); }
+.cal-resumen b { display: block; margin-top: 4px; font: 700 18px/1.1 var(--f-titulo); font-variant-numeric: tabular-nums; }
+.cal-semana, .cal-rejilla { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.cal-semana span { text-align: center; font: 600 11.5px/1 var(--f-titulo); color: var(--texto-suave); }
+.cal-dia { aspect-ratio: 1; border-radius: 12px; font: 600 13.5px/1 var(--f-texto); font-variant-numeric: tabular-nums; color: var(--texto); transition: transform 150ms var(--ease-suave), box-shadow 200ms; }
+.cal-dia:not(:disabled):hover { transform: scale(1.06); }
+.cal-dia:disabled { opacity: .35; cursor: default; }
+.cal-dia.hoy { box-shadow: inset 0 0 0 2px var(--texto); }
+.cal-dia.sel { box-shadow: inset 0 0 0 2.5px var(--primario), 0 4px 12px -4px color-mix(in srgb, var(--primario) 70%, transparent); }
+.n0 { background: var(--hundido); }
+.n1 { background: color-mix(in srgb, var(--primario) 25%, transparent); }
+.n2 { background: color-mix(in srgb, var(--primario) 48%, transparent); }
+.n3 { background: color-mix(in srgb, var(--primario) 72%, transparent); color: var(--boton-texto) !important; }
+.n4 { background: var(--primario); color: var(--boton-texto) !important; }
+[data-modo="claro"] .n3, [data-modo="claro"] .n4 { color: #fff !important; }
+.cal-leyenda { display: flex; align-items: center; justify-content: flex-end; gap: 4px; font-size: 11.5px; color: var(--texto-suave); }
+.cal-leyenda i { width: 14px; height: 14px; border-radius: 4px; }
+.cal-leyenda span { margin: 0 4px; }
+.cal-detalle { min-height: 60px; padding-top: 4px; border-top: 1px solid var(--linea); }
+.cal-ayuda { font-size: 13.5px; color: var(--texto-suave); padding-top: 8px; }
+.cal-dia-titulo { margin: 8px 0 8px; font: 600 14px/1.2 var(--f-titulo); }
+.cal-sesiones { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cal-sesiones li { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; padding: 10px 12px; border-radius: 12px; font-size: 13px; color: var(--texto-suave); background: color-mix(in srgb, var(--superficie) 55%, transparent); box-shadow: inset 0 0 0 1px var(--linea); }
+.cal-hora { font-weight: 600; color: var(--texto); font-variant-numeric: tabular-nums; }
+.cal-ok { color: var(--acierto-tinta); }
+.cal-nota { margin-left: auto; }
+.cal-nota b { color: var(--texto); }

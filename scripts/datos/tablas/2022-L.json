@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "31-36",
+  "pagina": 5,
+  "linea": 325,
+  "filas": 27,
+  "intro": "En la tabla siguiente se exponen las características principales de las salas de un edificio que se utilizan para la organización de cursos. En relación con la información indicada en ella, responda las seis preguntas siguientes:",
+  "desde": 31,
+  "hasta": 36,
+  "preguntas": [
+   "2022-L-P1-031",
+   "2022-L-P1-032",
+   "2022-L-P1-033",
+   "2022-L-P1-034",
+   "2022-L-P1-035",
+   "2022-L-P1-036"
+  ]
+ },
+ {
+  "nombre": "44-49",
+  "pagina": 6,
+  "linea": 438,
+  "filas": 15,
+  "intro": "En la siguiente tabla se ofrecen los datos de una academia de idiomas en cuanto al número de clases de inglés impartidas, la edad de los estudiantes y los libros que han vendido en diversos meses del año de su actividad económica. Responda las seis preguntas siguientes:",
+  "desde": 44,
+  "hasta": 49,
+  "preguntas": [
+   "2022-L-P1-044",
+   "2022-L-P1-045",
+   "2022-L-P1-046",
+   "2022-L-P1-047",
+   "2022-L-P1-048",
+   "2022-L-P1-049"
+  ]
+ }
+]

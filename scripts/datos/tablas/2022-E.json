@@ -1,0 +1,19 @@
+[
+ {
+  "nombre": "35-40",
+  "pagina": 5,
+  "linea": 343,
+  "filas": 27,
+  "intro": "En la tabla siguiente se exponen las características principales de las salas de un edificio que se utilizan para la organización de cursos. En relación con la información indicada en ella, responda las seis preguntas siguientes:",
+  "desde": 35,
+  "hasta": 40,
+  "preguntas": [
+   "2022-E-P1-035",
+   "2022-E-P1-036",
+   "2022-E-P1-037",
+   "2022-E-P1-038",
+   "2022-E-P1-039",
+   "2022-E-P1-040"
+  ]
+ }
+]

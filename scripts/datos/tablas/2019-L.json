@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Comunidades",
+  "pagina": 1,
+  "linea": 212,
+  "filas": 1,
+  "intro": "A la vista de los datos incluidos en el siguiente cuadro, conteste a las seis preguntas siguientes:",
+  "desde": 36,
+  "hasta": 41,
+  "preguntas": [
+   "2019-L-P1-036",
+   "2019-L-P1-037",
+   "2019-L-P1-038",
+   "2019-L-P1-039",
+   "2019-L-P1-040",
+   "2019-L-P1-041"
+  ]
+ },
+ {
+  "nombre": "Transportes",
+  "pagina": 1,
+  "linea": 317,
+  "filas": 1,
+  "intro": "En los cuadros siguientes se exponen los datos relativos a varias empresas de transportes, los tipos de combustibles que usan (T.C.) y su precio, así como las categorías en las que se clasifican las empresas en función de los criterios que se indican. Clasifique cada una de las empresas en las categorías mencionadas: marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "desde": 53,
+  "hasta": 58,
+  "preguntas": [
+   "2019-L-P1-053",
+   "2019-L-P1-054",
+   "2019-L-P1-055",
+   "2019-L-P1-056",
+   "2019-L-P1-057",
+   "2019-L-P1-058"
+  ]
+ }
+]

@@ -1,0 +1,2498 @@
+[
+ {
+  "id": "2017-L-P1-001",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 1,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 1 de la Ley 50/1997, de 27 de noviembre, del Gobierno, el Gobierno se compone de:",
+  "opciones": {
+   "a": "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, el Consejo de Ministros y las Comisiones Delegadas del Gobierno.",
+   "b": "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, los Ministros, el Consejo de Ministros y las Comisiones Delegadas del Gobierno.",
+   "c": "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, y los Ministros.",
+   "d": "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, los Ministros y los Secretarios de Estado."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-002",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 2,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información y buen gobierno crea, en materia de impugnaciones, una reclamación frente a toda resolución expresa o presunta en materia de acceso. Dicha reclamación:",
+  "opciones": {
+   "a": "Se tendrá que interponer con carácter preceptivo antes de impugnar la resolución en vía contencioso-administrativa.",
+   "b": "Se interpondrá en el plazo de dos meses a contar desde el día siguiente al de la notificación del acto impugnado o desde el siguiente a aquel en que se produzcan los efectos del silencio administrativo.",
+   "c": "Se tendrá que resolver y notificar en el plazo máximo de un mes, transcurrido el cual la reclamación se entenderá desestimada.",
+   "d": "Se interpondrá ante el Consejo de la Transparencia y Buen Gobierno."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-003",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 3,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 1.3 de la Constitución Española (en adelante CE), la forma política del Estado español es:",
+  "opciones": {
+   "a": "La Monarquía constitucional.",
+   "b": "La Monarquía democrática.",
+   "c": "La Monarquía parlamentaria.",
+   "d": "La Monarquía de derecho."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-004",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 4,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015) dispone que, en la organización central, los órganos directivos:",
+  "opciones": {
+   "a": "Se ordenan jerárquicamente entre sí de la siguiente forma: Secretario de Estado, Director general y Subdirector general.",
+   "b": "Son los Subsecretarios, Secretarios generales, Secretarios generales técnicos, Directores generales y los Subdirectores generales.",
+   "c": "No tienen la condición de alto cargo.",
+   "d": "Se crean, modifican y suprimen por Orden del Ministro respectivo, previa autorización del Ministerio de Hacienda y Función Pública."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-005",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 5,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale cuál de las siguientes es una institución de la Unión Europea, de conformidad con lo dispuesto en el artículo 13.1 de la versión consolidada del Tratado de la Unión Europea (en adelante TUE):",
+  "opciones": {
+   "a": "El Tribunal de Cuentas.",
+   "b": "El Comité de las Regiones.",
+   "c": "El Defensor del Pueblo.",
+   "d": "El Comité Económico y Social."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-006",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 6,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Tendrán capacidad de obrar ante las Administraciones Públicas, de conformidad con el artículo 3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante Ley 39/2015):",
+  "opciones": {
+   "a": "Solo las personas que la ostentan con arreglo a las normas civiles.",
+   "b": "Los menores de edad para el ejercicio y defensa de sus derechos e intereses, pero únicamente con la asistencia de la persona que ejerza la patria potestad, tutela o curatela.",
+   "c": "Los menores de edad para el ejercicio de aquellos de sus derechos cuya actuación esté permitida por el ordenamiento jurídico-administrativo sin la asistencia de la persona que ejerza la patria potestad, tutela o curatela.",
+   "d": "Los menores incapacitados, aun cuando la extensión de la incapacitación afecte al ejercicio y defensa de los derechos o intereses de que se trate."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-007",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 7,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 65 de la CE, ¿quién nombra a los miembros de la Casa Real?",
+  "opciones": {
+   "a": "El Presidente del Gobierno.",
+   "b": "El Presidente del Congreso.",
+   "c": "El Rey.",
+   "d": "Los Ministros, según su competencia."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-008",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 8,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De conformidad con la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, ¿qué se entiende por discriminación indirecta por razón de sexo?",
+  "opciones": {
+   "a": "La situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro.",
+   "b": "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+   "c": "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona.",
+   "d": "Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-009",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 9,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con la CE, ¿a quién corresponde sancionar las leyes?",
+  "opciones": {
+   "a": "Al Gobierno.",
+   "b": "Al Rey.",
+   "c": "A las Cortes Generales.",
+   "d": "Al Congreso de los Diputados."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-010",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 10,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública:",
+  "opciones": {
+   "a": "Las retribuciones de los funcionarios son básicas, complementarias y extraordinarias.",
+   "b": "Las pagas extraordinarias son de dos al año por un importe mínimo cada una de ellas de una mensualidad del sueldo y trienios, que se devengan los meses de junio y noviembre y se perciben en julio y diciembre.",
+   "c": "El sueldo y los trienios serán iguales en todas las Administraciones públicas, para cada uno de los grupos en que se clasifican los cuerpos y escalas.",
+   "d": "El sueldo de los funcionarios del grupo A no podrá exceder en más de dos veces al sueldo de los funcionarios del grupo E."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-011",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 11,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 58 de la Ley 40/2015, los órganos de gestión de una o varias áreas funcionalmente homogéneas son:",
+  "opciones": {
+   "a": "Los Ministerios.",
+   "b": "Las Secretarías Generales.",
+   "c": "Las Subsecretarías.",
+   "d": "Las Direcciones Generales."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-012",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 12,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 34 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria (en adelante LGP), el ejercicio presupuestario coincidirá con:",
+  "opciones": {
+   "a": "Con los escenarios plurianuales.",
+   "b": "Un año entero, de fecha a fecha.",
+   "c": "El año natural.",
+   "d": "Un año más el período prorrogado."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-013",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 13,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "La duración del mandato del Presidente del Consejo Europeo, según el artículo 15.5 del TUE, es de:",
+  "opciones": {
+   "a": "Dos años y medio, renovable una sola vez.",
+   "b": "Cinco años, renovable una sola vez.",
+   "c": "Tres años y medio, sin posibilidad de renovación.",
+   "d": "Seis años, sin posibilidad de renovación."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-014",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 14,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál ha sido el último Plan de Acción de Gobierno Abierto de España que fue aprobado en junio de 2017?",
+  "opciones": {
+   "a": "El Segundo.",
+   "b": "El Tercero.",
+   "c": "El Cuarto.",
+   "d": "El Primero."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-015",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 15,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo a lo establecido en la CE, el derecho de petición individual y colectivo se considera:",
+  "opciones": {
+   "a": "Un derecho y deber de los ciudadanos.",
+   "b": "Un principio rector de la política social y económica.",
+   "c": "Un derecho fundamental.",
+   "d": "Un valor social para los ciudadanos."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-016",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 16,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De conformidad con el artículo 74.2 de la CE, la prestación del consentimiento del Estado para obligarse por medio de tratados políticos requerirá la previa autorización de las Cortes Generales, que se adoptará:",
+  "opciones": {
+   "a": "Por mayoría de cada una de las Cámaras, iniciando el procedimiento el Congreso.",
+   "b": "Por mayoría de cada una de las Cámaras, iniciando el procedimiento el Senado.",
+   "c": "Por mayoría del Congreso, iniciando el procedimiento el Senado.",
+   "d": "Por mayoría del Congreso, iniciando el procedimiento el Presidente del Gobierno."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-017",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 17,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "NO forman parte del expediente administrativo, conforme al artículo 70 de la Ley 39/2015:",
+  "opciones": {
+   "a": "Los informes preceptivos.",
+   "b": "Los informes solicitados antes de la resolución definitiva.",
+   "c": "Las alegaciones del interesado.",
+   "d": "La información de carácter auxiliar."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-018",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 18,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General del Estado, los funcionarios públicos serán declarados en la situación de servicios especiales:",
+  "opciones": {
+   "a": "Cuando desempeñen cargos electivos de dedicación exclusiva en las Corporaciones Locales sean retribuidos o no.",
+   "b": "Si son designados representantes sindicales por alguna de las organizaciones sindicales con presencia en la Mesa General de Negociación.",
+   "c": "Cuando sean autorizados para realizar una misión por periodo de 24 meses en un organismo internacional.",
+   "d": "Al concedérseles la compatibilidad para el ejercicio de actividades profesionales privadas."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-019",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 19,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De conformidad con la Ley 39/2015, los actos de las Administraciones Públicas sujetos al derecho administrativo se presumirán válidos y producirán efectos:",
+  "opciones": {
+   "a": "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+   "b": "Desde el día siguiente a la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+   "c": "Retroactivamente cuando se trate de actos que produzcan efectos desfavorables al interesado, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto y no se lesione derechos o intereses legítimos de otras personas.",
+   "d": "En todo caso desde la fecha en que se notifiquen."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-020",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 20,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:",
+  "opciones": {
+   "a": "A la libre asociación profesional.",
+   "b": "A la participación en la consecución de los objetivos atribuidos a su unidad.",
+   "c": "A la libertad sindical.",
+   "d": "A la formación continua y a la actualización permanente de sus conocimientos."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-021",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 21,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "El artículo 72 de la Ley 39/2015 establece que el principio, en virtud del cual, en el procedimiento administrativo, se acordarán en un solo acto todos los trámites que, por su naturaleza, admitan un impulso simultáneo y no sea obligado su cumplimiento sucesivo, se denomina:",
+  "opciones": {
+   "a": "Principio de eficiencia administrativa.",
+   "b": "Principio de celeridad administrativa.",
+   "c": "Principio de simplificación administrativa.",
+   "d": "Principio de unicidad administrativa."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-022",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 22,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "El Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, según el artículo 18.4 del TUE:",
+  "opciones": {
+   "a": "No es miembro de la Comisión.",
+   "b": "Es uno de los Vicepresidentes de la Comisión.",
+   "c": "Es uno de los Vicepresidentes del Consejo Europeo.",
+   "d": "Es uno de los Vicepresidentes del Consejo."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-023",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 23,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con la CE, el Presidente del Tribunal Supremo será nombrado por:",
+  "opciones": {
+   "a": "El Consejo General del Poder Judicial.",
+   "b": "El Congreso de los Diputados.",
+   "c": "Las Cortes Generales.",
+   "d": "El Rey."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-024",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 24,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "La abdicación de S.M el Rey Juan Carlos I, conforme a lo dispuesto en la CE, se produjo mediante:",
+  "opciones": {
+   "a": "Real Decreto-ley.",
+   "b": "Real Decreto del Presidente del Gobierno.",
+   "c": "Ley Orgánica.",
+   "d": "Acuerdo del Consejo de Ministros."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-025",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 25,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 141 de la CE, cualquier alteración de los límites provinciales:",
+  "opciones": {
+   "a": "Habrá de ser aprobada por las Cortes Generales mediante ley orgánica.",
+   "b": "Será acordada por las Diputaciones provinciales afectadas, previa autorización del Senado.",
+   "c": "Será aprobada mediante reforma de los Estatutos de Autonomía afectados.",
+   "d": "Requiere la previa reforma constitucional, que seguirá el procedimiento previsto en el artículo 167 de la CE."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-026",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 26,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 76.1 de la Ley 39/2015, los interesados podrán, en cualquier momento del procedimiento administrativo, aducir alegaciones y aportar documentos u otros elementos de juicio, siempre que lo hagan:",
+  "opciones": {
+   "a": "Con anterioridad al trámite de audiencia.",
+   "b": "Con anterioridad a la propuesta de resolución.",
+   "c": "Con posterioridad al trámite de audiencia, pero antes de que se realice la propuesta de resolución.",
+   "d": "Solo con la solicitud o, en su caso, con la subsanación y mejora de la solicitud."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-027",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 27,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En virtud del derecho de acceso al se refiere el artículo 15 del Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE:",
+  "opciones": {
+   "a": "El interesado tendrá derecho a conocer si sus datos de carácter personal están siendo tratados, qué datos son objeto de dicho tratamiento, la finalidad del mismo, el origen de los citados datos y si se han comunicado o se van a comunicar a un tercero.",
+   "b": "El interesado, previo pago de un canon, tendrá derecho a obtener información sobre sus datos de carácter personal sometidos a tratamiento.",
+   "c": "El interesado tiene derecho a conocer el nombre y apellido de las personas que han accedido a sus datos.",
+   "d": "El interesado tendrá derecho a obtener información de sus datos de carácter personal sometidos a tratamiento, pero no de las comunicaciones que se prevean hacer de ellos."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-028",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 28,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según el artículo 13 de la CE, el derecho de sufragio activo y pasivo en las elecciones municipales reconocido en el artículo 23 a los ciudadanos no españoles se podrá reconocer, por tratado internacional o ley, atendiendo a criterios de:",
+  "opciones": {
+   "a": "Reciprocidad.",
+   "b": "Igualdad.",
+   "c": "Legitimidad.",
+   "d": "Soberanía."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-029",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 29,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el artículo 41 de la LGP, los estados de ingresos de los presupuestos se estructurarán siguiendo las clasificaciones:",
+  "opciones": {
+   "a": "Funcional y económica.",
+   "b": "Corriente y de capital.",
+   "c": "Orgánica y económica.",
+   "d": "Orgánica y de capital."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-030",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 30,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "La incorporación de los funcionarios de carrera de la Administración Civil del Estado como mutualistas a la Mutualidad General de Funcionarios Civiles del Estado:",
+  "opciones": {
+   "a": "Es obligatoria en el momento de adquirir la condición de funcionario.",
+   "b": "Es potestativa, pudiendo el funcionario optar entre permanecer en el Régimen General de la Seguridad Social o incorporarse a la Mutualidad.",
+   "c": "Es obligatoria los primeros 10 años desde el momento de adquirir la condición de funcionario, pudiéndose entonces optar entre pasar al Régimen General de la Seguridad Social o seguir en la Mutualidad.",
+   "d": "Es potestativa, pudiendo el funcionario optar entre permanecer en el Régimen General de la Seguridad Social o incorporarse a la Mutualidad. La opción se hace cada mes de enero y es válida para todo el año, no pudiéndose cambiar hasta el mes de enero siguiente."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-031",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 31,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes opciones tiene un significado más parecido a la palabra escrita en mayúscula? EXTREMO",
+  "opciones": {
+   "a": "Interés.",
+   "b": "Último.",
+   "c": "Acomodado.",
+   "d": "Semejante."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-032",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 32,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes opciones tiene un significado más parecido a la palabra escrita en mayúscula? HABITUAL",
+  "opciones": {
+   "a": "Vacilación.",
+   "b": "Ordinario.",
+   "c": "Usuario.",
+   "d": "Perdido."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-033",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 33,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Indique qué pareja de palabras NO tiene un significado parecido entre sí:",
+  "opciones": {
+   "a": "Regla – Norma.",
+   "b": "Júbilo – Gozo.",
+   "c": "Naturaleza – Cristalino.",
+   "d": "Vacilación – Indecisión."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-034",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 34,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Indique, entre las siguientes palabras, cuál es el antónimo de la palabra escrita en mayúsculas: AÑADIR",
+  "opciones": {
+   "a": "Acrecentar.",
+   "b": "Renunciar.",
+   "c": "Dispersar.",
+   "d": "Restar."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-035",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 35,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Indique, entre las siguientes palabras, cuál es el antónimo de la palabra escrita en mayúsculas: DISPENDIO",
+  "opciones": {
+   "a": "Amaño.",
+   "b": "Ahorro.",
+   "c": "Recóndito.",
+   "d": "Ligero."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-036",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 36,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Complete la serie numérica: 7-21-63-189-?",
+  "opciones": {
+   "a": "571.",
+   "b": "567.",
+   "c": "253.",
+   "d": "378."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-037",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 37,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale qué definición es la que se corresponde con la palabra escrita en mayúscula: FINAL",
+  "opciones": {
+   "a": "Que tiene las mismas características que otra persona o cosa en algún aspecto o en todos.",
+   "b": "Falta de ruido.",
+   "c": "Individuo de la especie humana.",
+   "d": "Que remata, cierra o perfecciona algo."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-038",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 38,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale qué definición es la que se corresponde con la palabra escrita en mayúscula: INDAGAR",
+  "opciones": {
+   "a": "Establecer un mercado de mayor importancia que el común, en paraje público y días señalados.",
+   "b": "Intentar averiguar algo discurriendo o con preguntas.",
+   "c": "Romper un vestido o tela.",
+   "d": "Ofender a la fama o al honor de alguien."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-039",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 39,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En las siguientes oraciones algunas letras han sido sustituidas por un guion bajo (\"_\"). ¿En cuántas de las siguientes oraciones la letra que falta debería llevar tilde? • ¿Para qu_ hablo si no me comprendes? • Mi madre fue la albac_a de la herencia. • Parecía haber olvidado lo sucedido el d_a anterior. • Sabía que cuando se quedara solo tendr_a que examinar el retrato.",
+  "opciones": {
+   "a": "0",
+   "b": "1",
+   "c": "2",
+   "d": "3"
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-040",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 40,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale el número de errores ortográficos existentes en la frase siguiente: \"Un trén es un veículo conpuesto por bagones, remolcados por una máquina, culla energuía se basa abitualmente en la electricidad o el carvón.\"",
+  "opciones": {
+   "a": "8",
+   "b": "6",
+   "c": "9",
+   "d": "7"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-041",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 41,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según el cuadro de datos, ¿qué UBICACIONES tienen un mayor y un menor número de libros?",
+  "opciones": {
+   "a": "Mayor: A-1; menor B-4",
+   "b": "Mayor: A-3; menor B-1",
+   "c": "Mayor: A-1; menor B-5",
+   "d": "Mayor: A-3; menor A-5"
+  },
+  "correcta": "c",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-042",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 42,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es la media de libros por UBICACIÓN de Derecho Público, y cuál la media por UBICACIÓN de Derecho Privado? Utilice dos decimales.",
+  "opciones": {
+   "a": "Derecho Público: 52,00 – Derecho Privado: 52,33",
+   "b": "Derecho Público: 56,08 – Derecho Privado: 52,33",
+   "c": "Derecho Público: 52,00 – Derecho Privado: 49,32",
+   "d": "Derecho Público: 56,08 – Derecho Privado: 49,32"
+  },
+  "correcta": "a",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-043",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 43,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Si retiramos de sus UBICACIONES los libros de Derecho Privado y los de Derecho Penal, ¿cuántos libros quedarán en el pasillo A?",
+  "opciones": {
+   "a": "282",
+   "b": "231",
+   "c": "293",
+   "d": "241"
+  },
+  "correcta": "b",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-044",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 44,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Si retiramos de sus UBICACIONES los libros de Derecho Constitucional, Derecho Procesal, Derecho Civil, Derecho Laboral, Contabilidad Fiscal, y Contabilidad de Organización de Servicios, ¿cuál es la media de libros que quedan por Estantería en los Pasillos A y B?",
+  "opciones": {
+   "a": "A: 34,00 y B: 30,2",
+   "b": "A: 47,6 y B: 30,2",
+   "c": "A: 39,67 y B: 41,6",
+   "d": "A: 49,7 y B: 41,6"
+  },
+  "correcta": "a",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-045",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 45,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Y si la capacidad máxima por estantería es de 75 libros, ¿cuántos libros más podríamos ubicar en los Pasillos A y B, para completar su capacidad?",
+  "opciones": {
+   "a": "A: 148 y B: 191",
+   "b": "A: 152 y B: 159",
+   "c": "A: 160 y B: 164",
+   "d": "A: 148 y B: 159"
+  },
+  "correcta": "b",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-046",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 46,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Qué estantería del pasillo B tiene una media de libros igual a 12?",
+  "opciones": {
+   "a": "B-5",
+   "b": "B-4",
+   "c": "B-3",
+   "d": "B-1"
+  },
+  "correcta": "a",
+  "contexto": "El siguiente cuadro de datos muestra el número de libros que se encuentran almacenados en una librería, clasificados por tipo de materias. Teniendo en cuenta que hay dos pasillos (A y B) y que en cada pasillo hay hasta siete estanterías, la tabla muestra el tipo, la ubicación y la cantidad de libros, agrupados por categorías (Derecho Público, Derecho Privado y Contabilidad):",
+  "tabla": "Librería",
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-047",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 47,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale la palabra que NO pertenece al grupo por no tener un significado parecido:",
+  "opciones": {
+   "a": "Mácula.",
+   "b": "Mancha.",
+   "c": "Puntuación.",
+   "d": "Tacha."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-048",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 48,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Dadas las siguientes equivalencias: a=0001 b=0010 c=0100 d=1000 e=0011 f=0101. ¿Qué serie de letras corresponde a la siguiente serie de números?: 001100011000010100100100",
+  "opciones": {
+   "a": "a-c-d-b-f-e",
+   "b": "e-b-c-a-d-f",
+   "c": "e-a-d-f-b-c",
+   "d": "b-f-e-d-a-c"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-049",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 49,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Si las consonantes mayúsculas valen 5, las vocales minúsculas valen 1, las consonantes minúsculas valen 3 y las vocales mayúsculas valen 2, ¿Cuánto vale la palabra \"Encadenado\"?",
+  "opciones": {
+   "a": "19",
+   "b": "23",
+   "c": "21",
+   "d": "25"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-050",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 50,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Señale qué palabra se corresponde con la definición dada: \"Facultad de decidir y ordenar la propia conducta\":",
+  "opciones": {
+   "a": "Contingencia.",
+   "b": "Voluntad.",
+   "c": "Aflicción.",
+   "d": "Observación."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-051",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 51,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Si las viviendas A y D tienen 115 metros cuadrados cada una, y las viviendas B y C tienen 17 metros cuadrados menos que A y D cada una, ¿Cuántos metros cuadrados hay por planta?",
+  "opciones": {
+   "a": "426",
+   "b": "530",
+   "c": "656",
+   "d": "218"
+  },
+  "correcta": "a",
+  "contexto": "Un edificio tiene dos Escaleras: A y B. Cada escalera tiene dos Plantas, 1 y 2. Y cada planta tiene cuatro VIVIENDAS: A, B, C, D.",
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-052",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 52,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Y si todas las viviendas A pagan de gastos por comunidad 105 €, y el resto 92 €, y ya han pagado todas las viviendas de la Planta 2 de la escalera B, ¿cuánto falta por recaudar?",
+  "opciones": {
+   "a": "1.235 €",
+   "b": "1.051 €",
+   "c": "1.143 €",
+   "d": "1.130 €"
+  },
+  "correcta": "c",
+  "contexto": "Un edificio tiene dos Escaleras: A y B. Cada escalera tiene dos Plantas, 1 y 2. Y cada planta tiene cuatro VIVIENDAS: A, B, C, D.",
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-053",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 53,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Qué combinación de números es la correcta para esta operación: _ x _ + _ = 36",
+  "opciones": {
+   "a": "10, 3, 3",
+   "b": "9, 4, 2",
+   "c": "15, 2, 6",
+   "d": "9, 6, 2"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-054",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 54,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Indique qué serie indica el orden alfabético correcto de las siguientes palabras:",
+  "opciones": {
+   "a": "Urgente, Wahabismo, Zapato, Yegua, Vela.",
+   "b": "Yegua, Urgente, Wahabismo, Zapato, Vela.",
+   "c": "Urgente, Vela, Wahabismo, Yegua, Zapato.",
+   "d": "Yegua, Zapato, Urgente, Vela, Wahabismo."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-055",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 55,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 1",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "b",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-056",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 56,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 2",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "c",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-057",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 57,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 3",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "c",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-058",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 58,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 4",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "b",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-059",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 59,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 5",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "d",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-060",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 60,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Empresa 6",
+  "opciones": {
+   "a": "Categoría A.",
+   "b": "Categoría B.",
+   "c": "Categoría C.",
+   "d": "Categoría D."
+  },
+  "correcta": "a",
+  "contexto": "A continuación, se exponen los datos relativos a varias empresas de tasaciones, los tipos de comisiones que cobran, así como las categorías en las que deben ser clasificadas las empresas en función de los criterios que se indican. Clasifique cada una de las empresas siguientes en las categorías mencionadas. Marque a) para la categoría A; b) para la categoría B; c) para la categoría C; y d) para la categoría D).",
+  "tabla": "Tasaciones",
+  "no_barajar_opciones": true
+ },
+ {
+  "id": "2017-L-P1-R01",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 1,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Indique, entre las siguientes palabras, cuál es el antónimo de la palabra escrita en mayúsculas: FLUIDO",
+  "opciones": {
+   "a": "Oscuro.",
+   "b": "Austero.",
+   "c": "Farragoso.",
+   "d": "Antiguo."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-R02",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 2,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo a lo establecido en la Constitución Española:",
+  "opciones": {
+   "a": "La justicia será gratuita en todo caso respecto de quienes acrediten insuficiencia de recursos para litigar.",
+   "b": "Los daños causados por error judicial que sean consecuencia del funcionamiento normal de la Administración de Justicia darán derecho a una indemnización a cargo del Estado.",
+   "c": "El Tribunal Supremo es el órgano del gobierno del Poder Judicial.",
+   "d": "Es obligado cumplir las sentencias y demás resoluciones del Ministerio Fiscal."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P1-R03",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 1,
+   "numero": 3,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Si las consonantes mayúsculas valen 5, las vocales minúsculas valen 1, las consonantes minúsculas valen 3 y las vocales mayúsculas valen 2, ¿Cuánto vale la palabra \"Babilónica\"?",
+  "opciones": {
+   "a": "22",
+   "b": "20",
+   "c": "23",
+   "d": "21"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-001",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 1,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, se entiende como información particular aquella relativa a:",
+  "opciones": {
+   "a": "La identificación de las autoridades y personal al servicio de las Administración General del Estado y de las entidades de derecho público vinculadas o dependientes de la misma bajo cuya responsabilidad se tramiten procedimientos.",
+   "b": "La identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas.",
+   "c": "La referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar.",
+   "d": "La referente a la tramitación de procedimientos, a los servicios públicos y prestaciones, así como a cualesquiera otros datos que aquellos tengan necesidad de conocer en sus relaciones con las Administraciones públicas, en su conjunto, o con alguno de sus ámbitos de actuación."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-002",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 2,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes programas no es un sistema operativo?",
+  "opciones": {
+   "a": "Windows.",
+   "b": "UNIX.",
+   "c": "Apache.",
+   "d": "Linux."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-003",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 3,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según la Ley 39/2015, si alguna persona física interesada no dispone de los medios electrónicos necesarios, su identificación o firma electrónica en el procedimiento administrativo podrá ser válidamente realizada por:",
+  "opciones": {
+   "a": "Cualquier empleado público mediante el uso del sistema de firma electrónica del que esté dotado para ello. C) El Registro Electrónico de Apoderamientos de la Administración General del Estado.",
+   "b": "Actuación administrativa automatizada.",
+   "c": "El Registro Electrónico de Apoderamientos de la Administración General del Estado.",
+   "d": "Un funcionario público mediante el uso del sistema de firma electrónica del que esté dotado para ello."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-004",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 4,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de estas medidas indica una cantidad menor de información?",
+  "opciones": {
+   "a": "Gigabyte.",
+   "b": "Terabyte.",
+   "c": "Petabyte.",
+   "d": "Megabyte."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-005",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 5,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de las siguientes siglas corresponde a una Red de área amplia?",
+  "opciones": {
+   "a": "LAN",
+   "b": "WAN",
+   "c": "PAN",
+   "d": "CAN"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-006",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 6,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, ¿cuál es el resultado de la siguiente operación: =COCIENTE(8;3)?",
+  "opciones": {
+   "a": "24",
+   "b": "2",
+   "c": "66",
+   "d": "2,66"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-007",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 7,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cómo se llama una computadora que lleva a cabo funciones de red para otras computadoras?",
+  "opciones": {
+   "a": "Concentrador.",
+   "b": "UNIX.",
+   "c": "Servidor.",
+   "d": "Ethernet."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-008",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 8,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Windows 10 quiero abrir la ventana Ejecutar. ¿Qué combinación de teclas realiza esta operación?",
+  "opciones": {
+   "a": "Tecla del Logotipo de Windows + r",
+   "b": "Tecla del Logotipo de Windows + a",
+   "c": "Tecla del Logotipo de Windows + e",
+   "d": "Tecla del Logotipo de Windows + m"
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-009",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 9,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En un campo de tipo \"Fecha/Hora\", ¿cuál de los siguientes formatos no existe en Access 2010?",
+  "opciones": {
+   "a": "Fecha general.",
+   "b": "Hora larga.",
+   "c": "Fecha mediana.",
+   "d": "Hora completa."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-010",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 10,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, ¿cuál de los siguientes formatos de celda NO habilita para el uso de decimales?",
+  "opciones": {
+   "a": "Científica.",
+   "b": "Número.",
+   "c": "Fracción.",
+   "d": "Moneda."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-011",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 11,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Qué protocolo utilizan para comunicarse un servidor web y un navegador?",
+  "opciones": {
+   "a": "ARP",
+   "b": "HTTP",
+   "c": "POP",
+   "d": "SMTP"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-012",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 12,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En la opción \"Este equipo\" del Explorador de Windows, además de las carpetas por defecto, encontraré información de:",
+  "opciones": {
+   "a": "Conexiones de Red.",
+   "b": "Nuevos elementos.",
+   "c": "Unidades de disco.",
+   "d": "Carpetas favoritas."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-013",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 13,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Queremos añadir una tabla al documento de Word. ¿En qué pestaña encontramos esta opción?",
+  "opciones": {
+   "a": "Insertar.",
+   "b": "Diseño de página.",
+   "c": "Correspondencia.",
+   "d": "Vista."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-014",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 14,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, si seleccionamos tres celdas con datos numéricos, y las combinamos y centramos, ¿qué ocurrirá?",
+  "opciones": {
+   "a": "Se conservan solo los datos del extremo superior izquierdo.",
+   "b": "Se borrarán los datos de las celdas.",
+   "c": "Se conservará el valor de la suma de los datos.",
+   "d": "Se conservará el valor promedio."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-015",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 15,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Qué función realiza la opción de \"Sombreado\" en un documento de Word?",
+  "opciones": {
+   "a": "Crea sombras en el marco del texto.",
+   "b": "Colorea el fondo del texto o párrafo seleccionado.",
+   "c": "Crea sombras en las letras del texto.",
+   "d": "Colorea las letras del texto."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-016",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 16,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con la Orden HAP/7/2014, de 8 de enero, por la que se regula el Registro de habilitados para la identificación y autenticación de ciudadanos en el ámbito de la Administración General del Estado y sus organismos públicos vinculados o dependientes, sólo podrán ser habilitados:",
+  "opciones": {
+   "a": "Los empleados públicos, en situación de servicio activo inscritos en el Registro Central de Personal, que dispongan de un certificado electrónico de empleado público, sin perjuicio de que los mismos puedan optar por la utilización del DNI electrónico.",
+   "b": "Los funcionarios de carrera, en situación de servicio activo inscritos en el Registro Central de Personal, que dispongan de un certificado electrónico de empleado público, sin perjuicio de que los mismos puedan optar por la utilización del DNI electrónico.",
+   "c": "Los funcionarios de carrera y los funcionarios interinos, en situación de servicio activo inscritos en el Registro Central de Personal, que dispongan de un certificado electrónico de empleado público, sin perjuicio de que los mismos puedan optar por la utilización del DNI electrónico.",
+   "d": "El Personal laboral, ya sea fijo, por tiempo indefinido o temporal, en situación de servicio activo inscritos en el Registro Central de Personal, que dispongan de un certificado electrónico de empleado público, sin perjuicio de que los mismos puedan optar por la utilización del DNI electrónico."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-017",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 17,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Windows 10 queremos abrir \"Inicio\". ¿Qué combinación de teclas realiza esta operación?",
+  "opciones": {
+   "a": "Ctrl + Mayúscula",
+   "b": "Ctrl + Barra espaciadora",
+   "c": "Ctrl + Esc",
+   "d": "Ctrl + A"
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-018",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 18,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Para qué se utiliza un protocolo FTP?",
+  "opciones": {
+   "a": "Para la lectura de páginas web.",
+   "b": "Para la programación de páginas HTML.",
+   "c": "Para la transferencia de ficheros.",
+   "d": "Para la edición de mensajes de internet."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-019",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 19,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Vamos a compartir un documento de Word, pero antes queremos comprobar qué información personal contiene. ¿Qué opción utilizaremos?",
+  "opciones": {
+   "a": "Preparar para compartir.",
+   "b": "Comprobar accesibilidad.",
+   "c": "Comprobar compatibilidad.",
+   "d": "Permisos."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-020",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 20,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, en un campo de tipo Fracción introducimos el valor 2/4. ¿Qué valor mostrará en la hoja tras sacar el foco de la celda?",
+  "opciones": {
+   "a": "2/4",
+   "b": "1/2",
+   "c": "0,5",
+   "d": "50%"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-021",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 21,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Según la Ley 39/2015, las Administraciones podrán realizar copias auténticas:",
+  "opciones": {
+   "a": "Mediante cualquier funcionario público.",
+   "b": "Mediante un funcionario habilitado o mediante actuación administrativa automatizada.",
+   "c": "Mediante cualquier empleado público.",
+   "d": "Únicamente mediante funcionario habilitado inscrito en el Registro de funcionarios habilitados para la identificación y autenticación de ciudadanos."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-022",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 22,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistema de Archivos de la Administración General del Estado y de sus Organismos Públicos y su régimen de acceso, NO es una clase de archivo del Sistema de Archivos de la Administración General del Estado el:",
+  "opciones": {
+   "a": "Archivo de gestión.",
+   "b": "Archivo intermedio.",
+   "c": "Archivo personal.",
+   "d": "Archivo histórico."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-023",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 23,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, ¿cuál de las siguientes funciones es de Texto?",
+  "opciones": {
+   "a": "COVAR",
+   "b": "SUSTITUIR",
+   "c": "BDMAX",
+   "d": "AMORTIZ.LIN"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-024",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 24,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En relación con un documento de Word, ¿cuál de los siguientes cuatro formatos de papel tiene un mayor tamaño?",
+  "opciones": {
+   "a": "Ejecutivo.",
+   "b": "A4.",
+   "c": "Carta.",
+   "d": "A3."
+  },
+  "correcta": "d",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-025",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 25,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál es la utilidad de un marcador en un navegador web?",
+  "opciones": {
+   "a": "Remarcar el texto de una página web.",
+   "b": "Guardar un enlace a la dirección de una página web.",
+   "c": "Guardar textos para hacer búsquedas en internet.",
+   "d": "Guardar los motores de búsqueda preferidos."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-026",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 26,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Desde un punto de restauración, ¿a cuál de los siguientes elementos, instalados después de crear el punto de restauración, no afecta la restauración del sistema Windows?",
+  "opciones": {
+   "a": "A los archivos personales.",
+   "b": "A las aplicaciones.",
+   "c": "A los controladores.",
+   "d": "A Las actualizaciones."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-027",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 27,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En Excel 2010, el valor de la celda E6 es igual a 18. ¿Qué valor devolverá la siguiente operación: =SI(E6>10;\"Alto\";\"Bajo\")?",
+  "opciones": {
+   "a": "Bajo",
+   "b": "Alto",
+   "c": "18",
+   "d": "10"
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-028",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 28,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "En un documento de Word, en \"Proteger documento\", establecemos la opción \"Marcar como final\". ¿Qué efecto tendrá sobre el documento?",
+  "opciones": {
+   "a": "Se requiere una contraseña para abrir este documento.",
+   "b": "Informa a los lectores de que el documento es definitivo y lo convierte en un documento de sólo lectura.",
+   "c": "Controla qué tipos de cambios pueden realizar las personas en este documento.",
+   "d": "Garantiza la integridad del documento con una firma digital invisible."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-029",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 29,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Queremos introducir códigos postales en una columna. ¿Qué formato de celda será el más adecuado en Excel 2010?",
+  "opciones": {
+   "a": "Texto.",
+   "b": "Especial.",
+   "c": "Número.",
+   "d": "General."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-030",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 30,
+   "reserva": false
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Estamos escribiendo un correo, pero antes de acabarlo debemos cerrar Outlook. Si salvamos los cambios al cerrar, ¿qué ocurre con este correo?",
+  "opciones": {
+   "a": "Se pierde el correo.",
+   "b": "Estará disponible en Borradores.",
+   "c": "Se enviará automáticamente al abrir Outlook.",
+   "d": "Estará disponible en la carpeta Archivo."
+  },
+  "correcta": "b",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-R01",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 1,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "¿Cuál de los siguientes elementos de un ordenador es un periférico?",
+  "opciones": {
+   "a": "CPU.",
+   "b": "RAM.",
+   "c": "Teclado.",
+   "d": "Bus de datos."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-R02",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 2,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "De acuerdo con el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, ¿cuál de las siguientes es una oficina de información y atención en los servicios centrales?",
+  "opciones": {
+   "a": "Las Oficinas de información y atención al ciudadano de los órganos territoriales de la Administración General del Estado.",
+   "b": "Las Oficinas de la Comisión Interministerial de Información Administrativa.",
+   "c": "Las Oficinas de información y atención al ciudadano de entidades de derecho público vinculadas o dependientes de la Administración General del Estado.",
+   "d": "Las Oficinas de Quejas y Sugerencias."
+  },
+  "correcta": "c",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ },
+ {
+  "id": "2017-L-P2-R03",
+  "origen": "oficial",
+  "examen": {
+   "anio": 2017,
+   "proceso": "libre",
+   "llamamiento": "ordinario",
+   "modelo": "A",
+   "parte": 2,
+   "numero": 3,
+   "reserva": true
+  },
+  "plantilla": "provisional",
+  "estado": "vigente",
+  "enunciado": "Queremos ver la información detallada de la versión de Windows 10 instalada. ¿Qué opción de la Configuración nos mostrará esta información?",
+  "opciones": {
+   "a": "Sistema y Acerca de.",
+   "b": "Actualización y seguridad, y Activación.",
+   "c": "Aplicaciones, y Aplicaciones y características.",
+   "d": "Cuentas y Tu información."
+  },
+  "correcta": "a",
+  "contexto": null,
+  "tabla": null,
+  "no_barajar_opciones": false
+ }
+]
