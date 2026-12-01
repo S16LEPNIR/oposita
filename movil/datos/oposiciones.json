@@ -1,0 +1,81 @@
+{
+ "oposiciones": [
+  {
+   "id": "aux-c2",
+   "nombre": "Auxiliar Administrativo del Estado",
+   "subgrupo": "C2",
+   "acceso": "libre",
+   "disponible": true,
+   "color": "lavanda",
+   "convocatoria": "Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839, 26/11/2026)",
+   "anio_convocatoria": 2027,
+   "fecha_boe": "26/11/2026",
+   "plazas": 1450,
+   "ejercicio": {
+    "minutos": 110,
+    "partes": [
+     {
+      "parte": 1,
+      "nombre": "Primera parte",
+      "preguntas": 60,
+      "reserva": 5,
+      "reparto": [
+       {
+        "bloque": "I",
+        "preguntas": 30,
+        "nombre": "Organización Pública"
+       },
+       {
+        "tipo": "psicotecnica",
+        "preguntas": 30,
+        "nombre": "Psicotécnicos"
+       }
+      ],
+      "escala": {
+       "min": 0,
+       "max": 50,
+       "aprobado": 25
+      }
+     },
+     {
+      "parte": 2,
+      "nombre": "Segunda parte",
+      "preguntas": 50,
+      "reserva": 5,
+      "reparto": [
+       {
+        "bloque": "II",
+        "preguntas": 50,
+        "nombre": "Actividad administrativa y ofimática"
+       }
+      ],
+      "escala": {
+       "min": 0,
+       "max": 50,
+       "aprobado": 25
+      }
+     }
+    ]
+   },
+   "puntuacion": {
+    "penalizacion_error": 0.3333333333333333,
+    "blanco_penaliza": false,
+    "formula_app": "netas = aciertos − fallos × penalización; nota_sobre_10 = max(0, netas) / preguntas_presentadas × 10",
+    "escala_oficial": {
+     "descripcion": "Cada parte se califica de 0 a 50 puntos (mínimo 25 para superarla) transformando las puntuaciones directas (netas) según los baremos de la Comisión Permanente de Selección. La puntuación directa mínima no puede ser inferior al 30 % de la máxima. Calificación final = suma de ambas partes (0–100).",
+     "minimo_directo_por_defecto": 0.3,
+     "nota": "El baremo exacto lo fija la CPS en cada convocatoria. La app aproxima la transformación de forma lineal por tramos: [0, mínimo] → [0, 25] y [mínimo, máximo] → [25, 50]."
+    }
+   }
+  },
+  {
+   "id": "adm-c1",
+   "nombre": "Administrativo del Estado",
+   "subgrupo": "C1",
+   "acceso": "libre",
+   "disponible": false,
+   "color": "salvia",
+   "etiqueta": "Próximamente"
+  }
+ ]
+}

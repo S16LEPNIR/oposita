@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/oposita/pc/sw.js', { scope: '/oposita/pc/' })})}
