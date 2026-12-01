@@ -6,6 +6,8 @@ import { duracionTexto } from '../asistente/frases';
 import { iconoHTML, ICONO_AREA } from '../diseno/iconos';
 import type { Sesion } from '../motor/sesion';
 import type { AreaId, Temario } from '../motor/tipos';
+import type { Dominio } from '../motor/dominio';
+import { htmlPerfil } from './forense';
 
 /** Gráfica SVG de la nota /10 tras cada respuesta (con línea del aprobado y puntos por resultado). */
 function grafica(s: Sesion): string {
@@ -34,7 +36,7 @@ function grafica(s: Sesion): string {
   </svg>`;
 }
 
-function contenido(s: Sesion, temario: Temario, terminada: boolean): HTMLElement {
+function contenido(s: Sesion, temario: Temario, terminada: boolean, dom?: Dominio): HTMLElement {
   const e = s.estado, hist = s.historial;
   const total = e.aciertos + e.fallos + e.blancos;
   const pct = (v: number) => (total ? Math.round((v / total) * 100) : 0);
@@ -76,14 +78,15 @@ function contenido(s: Sesion, temario: Temario, terminada: boolean): HTMLElement
       </div>
       <div class="es-leyenda"><span><i class="r-si"></i>Aciertos <b>${e.aciertos}</b> (${pct(e.aciertos)} %)</span><span><i class="r-no"></i>Fallos <b>${e.fallos}</b> (${pct(e.fallos)} %)</span><span><i class="r-blanco"></i>En blanco <b>${e.blancos}</b> (${pct(e.blancos)} %)</span></div>
     </section>
-    <section class="es-bloque"><h3>Por área en esta sesión</h3>${filasArea || '<p class="es-nada">Todavía no hay respuestas.</p>'}</section>`;
+    <section class="es-bloque"><h3>Por área en esta sesión</h3>${filasArea || '<p class="es-nada">Todavía no hay respuestas.</p>'}</section>
+    ${dom ? `<section class="es-bloque"><h3>${iconoHTML('usuario')} Tu perfil · todas tus respuestas</h3>${htmlPerfil(dom)}</section>` : ''}`;
   return el;
 }
 
 /** Estadísticas de la sesión en curso (o recién terminada). Se actualiza en directo mientras está abierta. */
-export function ventanaEstadisticasSesion(s: Sesion, temario: Temario, terminada = false): Promise<boolean> {
+export function ventanaEstadisticasSesion(s: Sesion, temario: Temario, terminada = false, dom?: Dominio): Promise<boolean> {
   const cont = h('div');
-  const pintar = () => cont.replaceChildren(contenido(s, temario, terminada));
+  const pintar = () => cont.replaceChildren(contenido(s, temario, terminada, dom));
   pintar();
   const desuscribir = s.al(pintar);
   const reloj = window.setInterval(pintar, 30000); // el tiempo transcurrido avanza

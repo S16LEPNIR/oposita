@@ -49,7 +49,7 @@ function crearFrente(o: Oposicion): HTMLElement {
         <div><b>${examenes}</b><span>${examenes === 1 ? 'examen' : 'exámenes'} del INAP</span></div>
         <div><b>${o.ejercicio?.minutos ?? 90}′</b><span>ejercicio único</span></div>
       </div>
-      <div class="frente-pie"><span>Convocatoria 2025</span><span>BOE 22/12/2025</span></div>
+      <div class="frente-pie"><span>Convocatoria ${o.anio_convocatoria ?? 2027}</span><span>BOE ${esc(o.fecha_boe ?? '26/11/2026')}</span></div>
     </div>`;
   return f;
 }

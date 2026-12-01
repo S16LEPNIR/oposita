@@ -1,0 +1,19 @@
+{
+ "originales": 944,
+ "finales": 830,
+ "fuera": {
+  "portada": 112,
+  "preambulo": 912,
+  "firma": 33,
+  "redaccion": 12,
+  "anexo": 176,
+  "intro": 2,
+  "meta": 236
+ },
+ "nMarcas": 90,
+ "nRespuestas": 225,
+ "nNov": 284,
+ "avisosNormas": 18,
+ "avisosElision": 11,
+ "indice": 2739
+}

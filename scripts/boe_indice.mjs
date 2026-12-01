@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const PDF = path.join(RAIZ, 'recursos/normativa/BOE-435_Normativa_ingreso_Cuerpo_General_Auxiliar_AGE_2026-05-20.pdf');
+const PDF = path.join(RAIZ, 'recursos/normativa/BOE-435_Normativa_ingreso_Cuerpo_General_Auxiliar_AGE_2026-11-30.pdf');
 const SALIDA = path.join(RAIZ, 'scripts/datos/boe435.json');
 
 const ORD = { primero: 1, primera: 1, segundo: 2, segunda: 2, tercero: 3, tercera: 3, cuarto: 4, cuarta: 4, quinto: 5, quinta: 5, sexto: 6, sexta: 6, 'séptimo': 7, 'séptima': 7, octavo: 8, octava: 8, noveno: 9, novena: 9, 'décimo': 10, 'décima': 10, 'undécimo': 11, 'undécima': 11, 'duodécimo': 12, 'duodécima': 12 };

@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { cargar as cargarBoe } from './boe_indice.mjs';
+import { asignarPrevision, construirForense } from './forense.mjs';
+import { construirApuntes } from './apuntes.mjs';
 import { EXAMENES } from './extraer.mjs';
 import { rutaImagen } from './recortar_tablas.mjs';
 
@@ -17,9 +19,9 @@ const IMAGENES_TABLA = {
   '2026-L|Desplazamientos': 'datos/imagenes/2026-L-tabla-desplazamientos.png',
 };
 
-// —— Temario (convocatoria: Resolución de 18/12/2025, BOE-A-2025-26262) ——
+// —— Temario (convocatoria: Resolución de 24/11/2026, BOE-A-2026-24839; mismo programa que la de 18/12/2025) ——
 const temario = {
-  fuente: 'Resolución de 18 de diciembre de 2025, de la Secretaría de Estado de Función Pública (BOE núm. 306, de 22/12/2025, BOE-A-2025-26262), Anexo I, apartado 3',
+  fuente: 'Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública (BOE-A-2026-24839, de 26/11/2026), recogida en el Código BOE-435 actualizado a 30/11/2026. Programa idéntico al de la Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)',
   areas: {
     A: { nombre: 'Constitución y poderes del Estado', corto: 'Constitución', color: '#F2785C', icono: 'landmark' },
     B: { nombre: 'Gobierno abierto, transparencia y datos', corto: 'Transparencia', color: '#F5B841', icono: 'eye' },
@@ -58,8 +60,8 @@ const temario = {
     [24, 'II', 'H', 'Procesadores de texto: Word 365. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.'],
     [25, 'II', 'H', 'Hojas de cálculo: Excel 365. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.'],
     [26, 'II', 'H', 'Bases de datos: Access 365. Principales funciones y utilidades. Tablas. Consultas. Formularios. Informes. Relaciones. Importación, vinculación y exportación de datos.'],
-    [27, 'II', 'H', 'Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones.'],
-    [28, 'II', 'H', 'La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web.'],
+    [27, 'II', 'H', 'Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones. Microsoft Teams y OneDrive (novedad de la convocatoria de 2027).'],
+    [28, 'II', 'H', 'La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web. Asistentes de inteligencia artificial en el puesto de trabajo: uso responsable y riesgos (novedad de la convocatoria de 2027).'],
   ].map(([numero, bloque, area, titulo]) => ({ numero, bloque, numero_en_bloque: bloque === 'I' ? numero : numero - 16, area, titulo })),
   versiones_ofimatica: 'Windows 11 y Microsoft 365 versión de escritorio',
 };
@@ -68,9 +70,9 @@ const temario = {
 const oposiciones = {
   oposiciones: [
     { id: 'aux-c2', nombre: 'Auxiliar Administrativo del Estado', subgrupo: 'C2', acceso: 'libre', disponible: true, color: 'lavanda',
-      convocatoria: 'Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)', plazas: 1700,
+      convocatoria: 'Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839, 26/11/2026)', anio_convocatoria: 2027, fecha_boe: '26/11/2026', plazas: 1450,
       ejercicio: {
-        minutos: 90,
+        minutos: 110,
         partes: [
           { parte: 1, nombre: 'Primera parte', preguntas: 60, reserva: 5, reparto: [{ bloque: 'I', preguntas: 30, nombre: 'Organización Pública' }, { tipo: 'psicotecnica', preguntas: 30, nombre: 'Psicotécnicos' }], escala: { min: 0, max: 50, aprobado: 25 } },
           { parte: 2, nombre: 'Segunda parte', preguntas: 50, reserva: 5, reparto: [{ bloque: 'II', preguntas: 50, nombre: 'Actividad administrativa y ofimática' }], escala: { min: 0, max: 50, aprobado: 25 } },
@@ -209,12 +211,22 @@ async function main() {
     }
     preguntas.push(salida);
   }
-  preguntas.sort((a, b) => b.examen.anio - a.examen.anio || a.id.localeCompare(b.id));
+  const defsIA = [];
+  for (const f of fs.readdirSync(CONT).filter((f) => /^generadas_.*.mjs$/.test(f)).sort()) defsIA.push(...(await import(pathToFileURL(path.join(CONT, f)))).default);
+  generadas(defsIA, preguntas, errores, boe);
+  asignarPrevision(preguntas, temario);
+  const apuntes = await construirApuntes({ dir: CONT, boe, preguntas, temario, errores });
+  preguntas.sort((a, b) => (b.examen?.anio ?? 0) - (a.examen?.anio ?? 0) || a.id.localeCompare(b.id));
   fs.mkdirSync(DATOS, { recursive: true });
   fs.writeFileSync(path.join(DATOS, 'preguntas.json'), JSON.stringify(preguntas));
   fs.writeFileSync(path.join(DATOS, 'temario.json'), JSON.stringify(temario, null, 1));
   fs.writeFileSync(path.join(DATOS, 'oposiciones.json'), JSON.stringify(oposiciones, null, 1));
-  escribirInforme({ oficiales, preguntas, grupos, pendientes, heredadas, conflictos, errores, avisos, porId });
+  fs.writeFileSync(path.join(DATOS, 'apuntes.json'), JSON.stringify(apuntes));
+  console.log(`Apuntes: ${Object.keys(apuntes.temas).length} temas, ${Object.keys(apuntes.textos).length} artículos citados`);
+  fs.writeFileSync(path.join(DATOS, 'forense.json'), JSON.stringify(construirForense(preguntas, temario, boe, oposiciones.oposiciones[0])));
+  const prev = preguntas.reduce((m, q) => (m[q.prevision] = (m[q.prevision] || 0) + 1, m), {});
+  console.log('Previsión:', JSON.stringify(prev));
+  escribirInforme({ oficiales, preguntas: preguntas.filter((q) => q.origen === 'oficial'), grupos, pendientes, heredadas, conflictos, errores, avisos, porId });
   const porArea = preguntas.reduce((m, q) => (m[q.area] = (m[q.area] || 0) + 1, m), {});
   console.log(`${preguntas.length} preguntas → public/datos/preguntas.json (${heredadas.size} con explicación heredada de un duplicado)`);
   console.log('Por área:', JSON.stringify(porArea));
@@ -224,6 +236,48 @@ async function main() {
   console.log(errores.length ? `\n✗ ${errores.length} ERRORES:\n  ` + errores.join('\n  ') : '\n✓ Sin errores de validación.');
   if (avisos.length) console.log(`\n! ${avisos.length} avisos:\n  ` + avisos.join('\n  '));
   if (errores.length) process.exitCode = 1;
+}
+
+// —— Preguntas creadas por IA (scripts/contenido/generadas_*.mjs) ——
+const UMBRAL_PARECIDO = 0.6;
+/**
+ * Añade las preguntas creadas por IA tras validarlas: 4 opciones, 1 correcta, «por qué no» de las otras 3, fuente,
+ * artículo presente en el BOE-435 si lo cita, y que no sea una copia de una oficial (similitud < 0,6).
+ */
+function generadas(defs, preguntas, errores, boe) {
+  const textoSet = (q) => bigramas(q.enunciado + ' ' + Object.values(q.opciones).join(' '));
+  const oficiales = preguntas.map((q) => [q.id, textoSet(q)]);
+  const ids = new Set();
+  for (const g of defs) {
+    const err = (m) => errores.push(`${g.id}: ${m}`);
+    if (ids.has(g.id)) err('id repetido'); ids.add(g.id);
+    if (Object.keys(g.opciones).length !== 4) err('no tiene 4 opciones');
+    if (!['a', 'b', 'c', 'd'].includes(g.correcta)) err('sin respuesta correcta');
+    const faltan = ['a', 'b', 'c', 'd'].filter((l) => l !== g.correcta && !g.no?.[l]);
+    if (faltan.length) err(`falta «por qué no» de ${faltan.join(', ')}`);
+    if (g.no?.[g.correcta]) err('explica como incorrecta la correcta');
+    if (!temario.areas[g.area]) err(`área ${g.area}`);
+    if (!temario.temas.some((t) => t.numero === g.tema)) err(`tema ${g.tema}`);
+    if (!['casi_seguro', 'muy_probable', 'probable', 'posible'].includes(g.prevision)) err('previsión no válida');
+    const [norma, articulo, refBoe = null, consolidado = null] = g.f ?? [];
+    if (!norma) err('sin fuente');
+    if (refBoe) {
+      const s = boe.find((x) => x.seccion === Number(refBoe.match(/§(\d+)/)?.[1]));
+      const a = String(articulo).match(/^(\d+)/)?.[1];
+      if (!s) err(`${refBoe} no existe`); else if (a && !s.articulos[a]) err(`art. ${a} no está en ${refBoe}`);
+    }
+    const set = textoSet(g);
+    const [masId, mas] = oficiales.reduce((m, [id, o]) => { const d = dice(set, o); return d > m[1] ? [id, d] : m; }, [null, 0]);
+    if (mas >= UMBRAL_PARECIDO) err(`demasiado parecida a ${masId} (${mas.toFixed(2)})`);
+    preguntas.push({
+      id: g.id, origen: 'generada', examen: null, plantilla: null, estado: 'vigente',
+      enunciado: g.enunciado, opciones: g.opciones, correcta: g.correcta, tema: g.tema, area: g.area, tipo: g.tipo,
+      contexto: null, requiere_imagen: null, no_barajar_opciones: false,
+      explicacion: { resumen: g.r, por_que_no: g.no, fuente: { norma, articulo, referencia_boe: refBoe, texto_consolidado: consolidado } },
+      grupo_duplicado: null, aviso_vigencia: null, prevision: g.prevision,
+      parecida_a: mas >= 0.3 ? masId : null,
+    });
+  }
 }
 
 // —— Informe de extracción (docs/informe_extraccion.md) ——

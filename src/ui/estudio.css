@@ -166,3 +166,16 @@
 .hoja .fb-titulo { font-size: 21px; }
 .hoja .acciones-hoja { margin-top: 18px; }
 .hoja .acciones-hoja .btn { width: 100%; }
+
+/* —— Semáforo, previsión y distintivo IA en la pestaña de la carta —— */
+.carta-pestana .pestana-dcha { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.carta-pestana .area { flex: 1 1 auto; }
+.carta-pestana .pestana-dcha .origen { margin-left: 0; }
+.carta-pestana .semaforo { margin-right: 2px; }
+@media (max-width: 560px) { .carta-pestana .pestana-dcha .origen { display: none; } }
+[data-movil="si"] .carta-pestana .pestana-dcha .origen { display: none; }
+.chip-area .chip-luz { display: inline-flex; margin-left: 2px; }
+.chip-area .chip-luz .semaforo { padding: 2px 4px; gap: 2px; }
+.chip-area .chip-luz .semaforo i { width: 5px; height: 5px; }
+.chip-nerd { height: 30px; min-width: 38px; padding: 0 10px; border-radius: var(--r-pildora); font-size: 17px; line-height: 1; background: color-mix(in srgb, var(--primario) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primario) 45%, transparent); transition: transform 150ms var(--ease-suave); }
+.chip-nerd:hover { transform: translateY(-1px) rotate(-6deg); }

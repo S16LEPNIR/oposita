@@ -2,7 +2,8 @@ import {
   createElement, Landmark, Eye, Building2, Scale, IdCard, HeartHandshake, FolderOpen, Monitor, Brain,
   Timer, ChartNoAxesCombined, CalendarDays, Settings, Check, X, ArrowRight, Volume2, VolumeX, SkipForward,
   ChevronDown, TriangleAlert, Repeat, Flame, Snowflake, Shuffle, Layers, RotateCcw, Target, Ellipsis, Square,
-  Download, Upload, Trash2, Sparkles, Mic, Play, Pause, Coffee, Lock, Info, Camera, UserPen, UserX, UserRound, ChevronLeft, ChevronRight,
+  Download, Upload, Trash2, Sparkles, Mic, Play, Pause, Coffee, Lock, Info, Camera, UserPen, UserX, UserRound, ChevronLeft, ChevronRight, Microscope,
+  BookOpen, Bookmark, Highlighter, Flag, ZoomIn, ZoomOut, ALargeSmall, Columns2, ScrollText, Eraser, ExternalLink, Search, Minus, Plus, CircleHelp, Pipette,
 } from 'lucide';
 import type { AreaId } from '../motor/tipos';
 
@@ -12,7 +13,9 @@ const MAPA = {
   settings: Settings, check: Check, x: X, 'arrow-right': ArrowRight, volume: Volume2, 'volume-off': VolumeX, skip: SkipForward,
   'chevron-down': ChevronDown, alert: TriangleAlert, repeat: Repeat, flame: Flame, snowflake: Snowflake, shuffle: Shuffle,
   layers: Layers, rewind: RotateCcw, target: Target, more: Ellipsis, square: Square, download: Download, upload: Upload,
-  trash: Trash2, sparkles: Sparkles, mic: Mic, play: Play, pause: Pause, coffee: Coffee, lock: Lock, info: Info, camera: Camera, 'user-pen': UserPen, 'user-x': UserX, usuario: UserRound, 'chevron-left': ChevronLeft, 'chevron-right': ChevronRight,
+  microscope: Microscope, trash: Trash2, sparkles: Sparkles, mic: Mic, play: Play, pause: Pause, coffee: Coffee, lock: Lock, info: Info, camera: Camera, 'user-pen': UserPen, 'user-x': UserX, usuario: UserRound, 'chevron-left': ChevronLeft, 'chevron-right': ChevronRight,
+  libro: BookOpen, liston: Bookmark, subrayador: Highlighter, bandera: Flag, ojo: Eye, 'zoom-mas': ZoomIn, 'zoom-menos': ZoomOut, texto: ALargeSmall,
+  'doble-pagina': Columns2, 'pergamino': ScrollText, borrador: Eraser, 'enlace-externo': ExternalLink, buscar: Search, menos: Minus, mas: Plus, ayuda: CircleHelp, cuentagotas: Pipette,
 } as const;
 export type NombreIcono = keyof typeof MAPA;
 

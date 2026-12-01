@@ -1,0 +1,61 @@
+// Apuntes · Área D (Procedimiento y régimen jurídico) · tema 11.
+export default {
+  11: {
+    lema: 'El tema más largo del bloque I cabe en dos ideas: cómo avanza un expediente y qué puedes hacer si no te gusta cómo acaba.',
+    bloques: [
+      { t: 'intro', x: 'Dos leyes de 2015 se reparten el trabajo: la ++Ley 39/2015++ regula la relación con la ciudadanía (==procedimiento, actos, recursos==) y la ++Ley 40/2015++ el funcionamiento interno (==órganos, competencias, responsabilidad==). Cuando la vía administrativa se agota, entra la ++Ley 29/1998++ (jurisdicción contencioso-administrativa).' },
+      { t: 'h', x: 'Las fases del procedimiento' },
+      { t: 'pasos', items: [
+        { t: 'Iniciación', x: '==De oficio== (por acuerdo del órgano: propia iniciativa, orden superior, petición razonada o denuncia) o ==a solicitud del interesado==. Si la solicitud tiene defectos: ==diez días para subsanar==, o se le tiene por desistido (art. 68).' },
+        { t: 'Ordenación', x: 'Se forma el ==expediente== y se impulsa ==de oficio== en todos sus trámites, respetando el orden de incoación en asuntos de naturaleza homogénea.' },
+        { t: 'Instrucción', x: 'Alegaciones, prueba (entre 10 y 30 días), informes (en 10 días), ==audiencia== a los interesados (no menos de 10 días ni más de 15) e información pública (no menos de 20 días).' },
+        { t: 'Finalización', x: 'Resolución, desistimiento, renuncia, declaración de ==caducidad==, imposibilidad material de continuar o terminación convencional.' },
+      ] },
+      { t: 'art', n: 'Ley 39/2015', a: '68', solo: [1], marcas: ['en un plazo de diez días', 'se le tendrá por desistido de su petición'] },
+      { t: 'h', x: 'Plazos, silencio y notificaciones' },
+      { t: 'iconos', items: [
+        { ico: '📅', t: 'Cómputo (art. 30)', x: 'Los días son ==hábiles== salvo que se diga otra cosa: se excluyen ==sábados, domingos y festivos==. Los plazos por días se cuentan desde el ==día siguiente== a la notificación. Los de meses o años, ==de fecha a fecha==. Si el último día es inhábil, se prorroga al primer día hábil siguiente.' },
+        { ico: '⏰', t: 'Obligación de resolver (art. 21)', x: 'La Administración ==siempre== debe resolver y notificar. El plazo máximo lo fija la norma del procedimiento y ==no puede superar seis meses== salvo ley o Derecho de la UE. Si no se fija: ==tres meses==.' },
+        { ico: '🤫', t: 'Silencio (art. 24)', x: 'En los procedimientos a solicitud, la regla es el silencio ==positivo== (estimatorio). Es ==negativo== en el derecho de petición, en las facultades sobre dominio público o servicio público, en actividades que dañen el medio ambiente, en la responsabilidad patrimonial y en la impugnación de actos. En los iniciados de oficio, puede haber caducidad o desestimación.' },
+        { ico: '✉️', t: 'Notificación (art. 40)', x: 'Se cursa en ==diez días== desde que se dicta el acto, con el texto íntegro, si pone fin o no a la vía administrativa, los recursos, el órgano y el plazo.' },
+        { ico: '💻', t: 'Notificación electrónica (art. 43)', x: 'Se entiende ==rechazada== si pasan ==diez días naturales== desde la puesta a disposición sin acceder a su contenido.' },
+        { ico: '📬', t: 'Notificación en papel (art. 42)', x: 'Si no hay nadie, ==un segundo intento== en hora distinta dentro de los ==tres días siguientes== (con al menos tres horas de diferencia, antes y después de las 15:00). Puede recogerla ==cualquier persona mayor de catorce años== que esté en el domicilio.' },
+      ] },
+      { t: 'ejemplo', titulo: 'Cómputo práctico', x: 'Te notifican el ==viernes 6 de marzo== un plazo de 10 días hábiles. Empiezas a contar el lunes 9 (el sábado y el domingo no cuentan) y el último día es el ==viernes 20==. Si fuera un plazo de un mes desde el 6 de marzo, acabaría el ==6 de abril==.' },
+      { t: 'h', x: 'El acto administrativo: válido, nulo o anulable' },
+      { t: 'tabla', cab: ['', 'Nulidad de pleno derecho (art. 47)', 'Anulabilidad (art. 48)'], filas: [
+        ['Cuándo', 'Lesionan derechos con ==amparo==; órgano ==manifiestamente incompetente== por materia o territorio; contenido ==imposible==; constitutivos de ==delito==; ==prescindiendo total y absolutamente del procedimiento==; actos presuntos contrarios al ordenamiento que dan facultades sin requisitos esenciales', '==Cualquier otra infracción== del ordenamiento, incluso la ==desviación de poder==. El defecto de forma solo si causa indefensión o impide alcanzar el fin'],
+        ['¿Se convalida?', 'No', 'Sí (art. 52)'],
+        ['Revisión de oficio', 'En ==cualquier momento==, con dictamen favorable del Consejo de Estado (art. 106)', 'Declaración de ==lesividad== en ==cuatro años== y recurso contencioso (art. 107)'],
+      ] },
+      { t: 'p', x: 'Los actos se ==presumen válidos y producen efectos desde que se dictan==, salvo que digan otra cosa ([[Ley 39/2015|39]]). Los actos desfavorables se pueden ==revocar== mientras no haya prescrito la acción, y los errores materiales o aritméticos se ==rectifican en cualquier momento== (art. 109).' },
+      { t: 'h', x: 'Los recursos administrativos' },
+      { t: 'mapa', raiz: '¿Qué recurso pongo?', ramas: [
+        { ico: '⬆️', t: 'Alzada', x: 'Contra actos que ==NO ponen fin a la vía administrativa==, ante el ==superior jerárquico== (se puede presentar ante el que dictó el acto).', hijos: ['Plazo: ==un mes== si el acto es expreso', 'Resolver: ==tres meses==; si no, desestimado (salvo el caso del doble silencio)', 'Contra su resolución solo cabe el extraordinario de revisión'] },
+        { ico: '🔄', t: 'Reposición', x: '==Potestativo==, contra actos que ==SÍ ponen fin a la vía administrativa==, ante el ==mismo órgano== que lo dictó.', hijos: ['Plazo: ==un mes== si el acto es expreso', 'Resolver: ==un mes==', 'Si lo pones, no puedes ir al contencioso hasta que se resuelva o se desestime por silencio'] },
+        { ico: '🧨', t: 'Extraordinario de revisión', x: 'Contra ==actos firmes==, ante el órgano que lo dictó, solo por ==cuatro causas tasadas==.', hijos: ['Error de hecho que resulte del propio expediente → ==4 años==', 'Documentos de valor esencial aparecidos después → 3 meses', 'Documentos o testimonios declarados falsos por sentencia firme → 3 meses', 'Prevaricación, cohecho, violencia u otra conducta punible declarada en sentencia firme → 3 meses'] },
+      ] },
+      { t: 'art', n: 'Ley 39/2015', a: '123', marcas: ['pongan fin a la vía administrativa', 'potestativamente en reposición ante el mismo órgano'] },
+      { t: 'regla', x: '**Alzada = arriba** (al superior, porque el acto aún no pone fin a la vía). **Reposición = repetir** ante el mismo órgano (el acto ya pone fin). Los dos: ==un mes== para recurrir. Para resolver: alzada ==tres==, reposición ==uno==.' },
+      { t: 'h', x: 'El recurso contencioso-administrativo (Ley 29/1998)' },
+      { t: 'iconos', items: [
+        { ico: '🎯', t: 'Qué se impugna (art. 25)', x: '==Disposiciones generales== y ==actos expresos y presuntos que pongan fin a la vía administrativa== (y los de trámite cualificados), la ==inactividad== de la Administración y sus actuaciones materiales en ==vía de hecho==.' },
+        { ico: '⏳', t: 'Plazo (art. 46)', x: '==Dos meses== desde el día siguiente a la publicación o notificación del acto expreso. Contra la vía de hecho: 10 días desde el requerimiento o 20 si no lo hay.' },
+        { ico: '🧑‍🤝‍🧑', t: 'Las partes', x: '++Capacidad++: quien la tenga según la Ley de Enjuiciamiento Civil. ++Legitimación++: quien tenga un ==derecho o interés legítimo==. ++Representación y defensa++ (art. 23): ante órganos ==unipersonales==, procurador opcional y ==abogado siempre==; ante ==colegiados==, procurador y abogado. Los ==funcionarios== pueden defenderse por sí mismos en cuestiones de personal que no impliquen separación.' },
+      ] },
+      { t: 'h', x: 'Lo que tienes que saber de la Ley 40/2015' },
+      { t: 'tabla', cab: ['Técnica', 'Qué es'], filas: [
+        ['Delegación de competencias (art. 9)', 'Un órgano traslada el ==ejercicio== (no la titularidad) a otro de la misma Administración. No se delegan, entre otras, las relaciones con la Jefatura del Estado o las Cortes, la potestad reglamentaria ni la resolución de recursos contra los propios actos'],
+        ['Avocación (art. 10)', 'El superior ==se queda== con un asunto que correspondía a un órgano dependiente'],
+        ['Encomienda de gestión (art. 11)', 'Se encarga la realización de actividades ==materiales o técnicas== a otro órgano o entidad, sin cederle la competencia'],
+        ['Delegación de firma (art. 12)', 'Solo se firma; la resolución sigue siendo del titular'],
+        ['Suplencia (art. 13)', 'Sustitución temporal por vacante, ausencia o enfermedad'],
+      ] },
+      { t: 'p', x: 'La ++abstención++ es un deber (art. 23: interés personal, parentesco, amistad íntima o enemistad manifiesta, haber intervenido como perito o testigo, relación de servicio…); la ++recusación++ la promueven los interesados. Las reclamaciones de ++responsabilidad patrimonial++ prescriben al ==año==. Y si una ley sancionadora no fija plazos, las infracciones prescriben a los ==3 años, 2 años y 6 meses== (muy graves, graves y leves) ([[Ley 40/2015|30]]).' },
+      { t: 'ojo', x: 'Capacidad de obrar ante la Administración ([[Ley 39/2015|3]]): también la tienen los ==menores de edad== para los derechos que puedan ejercer sin sus padres o tutores, y los grupos de afectados, uniones y entidades sin personalidad jurídica cuando la ley lo declare.' },
+      { t: 'tarjetas', items: [['¿Plazo máximo para resolver si no se dice nada?', '3 meses'], ['¿Plazo para subsanar una solicitud?', '10 días'], ['¿Notificación electrónica rechazada?', 'A los 10 días naturales'], ['¿Plazo del contencioso contra acto expreso?', '2 meses'], ['¿Recurso contra actos firmes?', 'Extraordinario de revisión'], ['¿Lesividad?', 'En 4 años']] },
+      { t: 'consejo', x: 'De este tema cae una media de **cuatro preguntas**, y casi siempre de plazos. Hazte tu propia tabla de plazos (10 días, 1 mes, 3 meses, 2 meses, 4 años) y repásala la semana del examen.' },
+      { t: 'cayo', n: 4 },
+    ],
+  },
+};

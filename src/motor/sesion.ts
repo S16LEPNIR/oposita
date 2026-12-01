@@ -44,7 +44,9 @@ export class Sesion {
     return this.banco.filter((p) =>
       (p.estado === 'vigente' || (this.ajustes.mostrar_anuladas && p.estado === 'anulada')) && p.correcta !== null &&
       (this.ajustes.filtro_origen === 'ambas' || p.origen === this.ajustes.filtro_origen) &&
-      (this.modo !== 'areas' || !this.areas.length || this.areas.includes(p.area)));
+      (this.modo !== 'areas' || !this.areas.length || this.areas.includes(p.area)) &&
+      // «Imprescindibles»: lo que el análisis forense da por casi seguro (incluidas reservas) y las creadas por IA para 2027.
+      (this.modo !== 'clave' || (p.area !== 'P' && (p.prevision === 'casi_seguro' || p.origen === 'generada'))));
   }
 
   async preparar() {

@@ -1,6 +1,6 @@
 # Informe de extracción de preguntas oficiales
 
-Generado por `node scripts/construir_datos.mjs` el 29/11/2026. Fuente: `recursos/examenes/`, solo el **modelo A** de cada examen (o el único modelo publicado).
+Generado por `node scripts/construir_datos.mjs` el 1/12/2026. Fuente: `recursos/examenes/`, solo el **modelo A** de cada examen (o el único modelo publicado).
 
 ## Recuento por examen
 

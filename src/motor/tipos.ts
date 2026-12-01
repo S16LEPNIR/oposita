@@ -23,18 +23,25 @@ export interface Pregunta {
   } | null;
   grupo_duplicado: string | null;
   aviso_vigencia: string | null;
+  /** Previsión forense de que caiga (o caiga algo equivalente) en la próxima convocatoria. */
+  prevision: Prevision;
+  /** Solo en las creadas por IA: la oficial más parecida (si se parece algo). */
+  parecida_a?: string | null;
 }
+
+export type Prevision = 'casi_seguro' | 'muy_probable' | 'probable' | 'posible';
+export const TEXTO_PREVISION: Record<Prevision, string> = { casi_seguro: 'Casi seguro', muy_probable: 'Muy probable', probable: 'Probable', posible: 'Posible' };
 
 export interface Area { nombre: string; corto: string; color: string; icono: string }
 export interface Temario { areas: Record<AreaId, Area>; temas: { numero: number; bloque: 'I' | 'II'; area: AreaId; titulo: string }[] }
 
 export interface Oposicion {
-  id: string; nombre: string; subgrupo: string; disponible: boolean; color: 'lavanda' | 'salvia' | 'arena'; etiqueta?: string;
+  id: string; nombre: string; subgrupo: string; disponible: boolean; anio_convocatoria?: number; fecha_boe?: string; plazas?: number; color: 'lavanda' | 'salvia' | 'arena'; etiqueta?: string;
   ejercicio?: { minutos: number; partes: { parte: number; preguntas: number; reserva: number; escala: { min: number; max: number; aprobado: number } }[] };
   puntuacion?: { penalizacion_error: number; blanco_penaliza: boolean; escala_oficial: { minimo_directo_por_defecto: number } };
 }
 
-export type ModoEstudio = 'libre' | 'areas' | 'fallos' | 'simulacro';
+export type ModoEstudio = 'libre' | 'areas' | 'fallos' | 'clave' | 'simulacro';
 export type Resultado = 'si' | 'no' | 'blanco';
 
 export interface RegistroRespuesta {
@@ -64,3 +71,22 @@ export const AJUSTES_POR_DEFECTO: Ajustes = {
   sonido: true, volumen: 0.8,
   reducir_efectos: false, modo_movil: import.meta.env.VITE_VARIANTE === 'movil', mostrar_anuladas: false, filtro_origen: 'ambas',
 };
+
+// —— Datos forenses (public/datos/forense.json, generados por scripts/forense.mjs) ——
+export interface NormaForense { norma: string; apodo: string | null; n: number; url: string | null }
+export interface ArticuloForense { norma: string; apodo: string | null; art: string; n: number; anios: number[]; area: AreaId; tema: number | null; ids: string[]; url: string | null; texto: string | null }
+export interface RepetidaForense { area: AreaId; ids: string[]; examenes: string[]; enunciado: string; respuesta: string | null }
+export interface AreaForense {
+  descripcion: string; consejos: string[]; porEx: Record<string, number>; mediaRec: number; puntos: number; parte: 1 | 2; etiqueta: Prevision;
+  temas: number[]; normas: NormaForense[]; articulos: string[]; repetidas: RepetidaForense[];
+  programas: { nombre: string; porEx: Record<string, number> }[] | null; subtipos: { nombre: string; porEx: Record<string, number> }[] | null;
+}
+export interface TemaForense {
+  numero: number; bloque: 'I' | 'II'; area: AreaId; titulo: string; etiqueta: Prevision; porEx: Record<string, number>; total: number; presencia: number;
+  mediaRec: number; min: number; max: number; puntos: number; epigrafes: string[]; normas: NormaForense[]; articulos: string[];
+}
+export interface Forense {
+  generado: string; examenes: { clave: string; nombre: string }[]; recientes: string[]; criterio: string;
+  areas: Record<AreaId, AreaForense>; temas: TemaForense[]; articulos: Record<string, ArticuloForense>; repetidas: RepetidaForense[];
+  curiosidades: { letras: Record<Letra, number>; total: number; largaPct: number }; practicos: { t: string; d: string }[];
+}

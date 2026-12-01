@@ -21,10 +21,13 @@ import { abrirAjustes } from './ajustes';
 import { seguro } from './errores';
 import { abrirCalendario } from './calendario';
 import { ventanaEstadisticasSesion } from './estadisticas_sesion';
+import { Dominio, htmlSemaforo, TEXTO_LUZ } from '../motor/dominio';
+import { htmlPrevision, ventanaAnalisis, ventanaArea } from './forense';
+import { abrirTemario } from './temario';
 import { ventanaFinSesion, ventanaObjetivo, ventanaObjetivoCumplido, ventanaPausa, ventanaProximamente, elegirAreas } from './ventanas';
 
 const MODOS: { valor: ModoEstudio; texto: string }[] = [
-  { valor: 'libre', texto: 'Libre' }, { valor: 'areas', texto: 'Por área' }, { valor: 'fallos', texto: 'Fallos' }, { valor: 'simulacro', texto: 'Simulacro' },
+  { valor: 'libre', texto: 'Libre' }, { valor: 'areas', texto: 'Por área' }, { valor: 'fallos', texto: 'Fallos' }, { valor: 'clave', texto: 'Clave' }, { valor: 'simulacro', texto: 'Simulacro' },
 ];
 
 /** Color de tinta legible sobre el color de área (blanco u oscuro). */
@@ -41,6 +44,8 @@ export function escenaEstudio(raiz: HTMLElement) {
   const regla = { penalizacion_error: opo.puntuacion?.penalizacion_error ?? 1 / 3, blanco_penaliza: opo.puntuacion?.blanco_penaliza ?? false };
   let sesion = new Sesion(app.datos.preguntas, opo.id, 'libre', regla, app.ajustes);
   const temario = app.datos.temario;
+  /** Semáforo de dominio (por defecto todo en rojo; evoluciona con las respuestas). */
+  const dominio = new Dominio(app.datos.porId);
 
   // ——— Estructura ———
   const escena = h('section', { class: 'escena estudio', 'aria-label': 'Estudio' });
@@ -53,11 +58,15 @@ export function escenaEstudio(raiz: HTMLElement) {
   // Cabecera con la foto de perfil (pulsar para cambiarla). Late con la voz, como hacía el orbe.
   const orbe = new Avatar(84);
   const nombreEl = h('b', { class: 'nombre-usuario' }, nombreCompleto());
+  // «Mi Temario»: siempre a mano, arriba a la derecha y alineado con el perfil (en cualquier modo de estudio).
+  const bTemario = h('button', { class: 'boton-temario', type: 'button', title: 'Mi Temario: el Código BOE-435 interactivo (T)', 'aria-label': 'Abrir Mi Temario' },
+    h('span', { class: 'ic' }, icono('libro')), 'Mi Temario');
+  bTemario.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await abrirTemario(); }));
   panel.append(h('header', { class: 'panel-cabecera' }, orbe.el,
     h('div', { class: 'datos' },
       h('span', { class: 'etiqueta' }, 'Usuario'),
       nombreEl,
-      h('span', { class: 'linea', html: `Oposición: <b>${esc(opo.nombre)}</b>` }))));
+      h('span', { class: 'linea', html: `Oposición: <b>${esc(opo.nombre)}</b>` })), bTemario));
   const alPerfil = () => { nombreEl.textContent = nombreCompleto(); };
   window.addEventListener(EVENTO_PERFIL, alPerfil);
 
@@ -65,10 +74,16 @@ export function escenaEstudio(raiz: HTMLElement) {
   const contModos = h('div', { class: 'modos' });
   const chips = h('div', { class: 'chips-area', hidden: true });
   let areasSel: AreaId[] = [];
+  const bNerd = h('button', { class: 'chip-nerd', type: 'button', title: 'Nota forense del área: qué cae, su peso y el temario', 'aria-label': 'Nota forense del área' }, '🤓');
+  bNerd.addEventListener('click', seguro(async () => {
+    sonar('clic', { volumen: 0.6 }); callar();
+    await ventanaArea(areasSel.at(-1) ?? sesion.carta?.pregunta.area ?? 'A', dominio);
+  }));
   const pintarChips = () => {
     chips.replaceChildren(...(Object.keys(temario.areas) as AreaId[]).map((id) => {
-      const b = h('button', { class: 'chip-area', type: 'button', 'aria-pressed': String(areasSel.includes(id)), title: temario.areas[id].nombre },
-        h('span', { class: 'punto' }), temario.areas[id].corto);
+      const luz = dominio.area(id).luz;
+      const b = h('button', { class: 'chip-area', type: 'button', 'aria-pressed': String(areasSel.includes(id)), title: `${temario.areas[id].nombre} · ${TEXTO_LUZ[luz]}` },
+        h('span', { class: 'punto' }), temario.areas[id].corto, h('span', { class: 'chip-luz', html: htmlSemaforo(luz) }));
       b.style.setProperty('--c', `var(--area-${id})`);
       b.addEventListener('click', async () => {
         areasSel = areasSel.includes(id) ? areasSel.filter((x) => x !== id) : [...areasSel, id];
@@ -76,10 +91,10 @@ export function escenaEstudio(raiz: HTMLElement) {
         await reiniciarCola('areas');
       });
       return b;
-    }));
+    }), bNerd);
   };
   const selModo = segmentos(MODOS, 'libre', async (m) => {
-    if (m === 'simulacro') { await ventanaProximamente('Simulacro oficial', 'El simulacro de 60 + 50 preguntas con cuenta atrás de 90 minutos llega en la fase 3, cuando esté el banco completo.'); marcarModo(sesion.modo); return; }
+    if (m === 'simulacro') { await ventanaProximamente('Simulacro oficial', 'El simulacro de 60 + 50 preguntas con cuenta atrás de 110 minutos (convocatoria 2027) llega en la siguiente fase.'); marcarModo(sesion.modo); return; }
     chips.hidden = m !== 'areas';
     if (m === 'areas' && !areasSel.length) pintarChips();
     await reiniciarCola(m);
@@ -108,7 +123,8 @@ export function escenaEstudio(raiz: HTMLElement) {
   const bStats = h('button', { class: 'herramienta', type: 'button', 'aria-label': 'Estadísticas de la sesión', title: 'Estadísticas de la sesión' }, icono('chart'));
   const bCal = h('button', { class: 'herramienta', type: 'button', 'aria-label': 'Calendario', title: 'Calendario' }, icono('calendar'));
   const bAj = h('button', { class: 'herramienta', type: 'button', 'aria-label': 'Ajustes', title: 'Ajustes' }, icono('settings'));
-  herr.append(bTiempo, bStats, bCal, bAj);
+  const bAnalisis = h('button', { class: 'herramienta', type: 'button', 'aria-label': 'Análisis forense', title: 'Análisis forense: lo que más cae y cuánto pesa' }, icono('microscope'));
+  herr.append(bTiempo, bStats, bAnalisis, bCal, bAj);
   panel.append(herr);
 
   // Feedback
@@ -191,7 +207,7 @@ export function escenaEstudio(raiz: HTMLElement) {
   let bSiguiente: HTMLButtonElement | null = null;
   let bSaltar: HTMLButtonElement | null = null;
   let hoja: HTMLElement | null = null;
-  const textoOrigen = (p: Pregunta) => p.origen === 'generada' ? 'Pregunta de práctica'
+  const textoOrigen = (p: Pregunta) => p.origen === 'generada' ? 'Creada por IA'
     : `Examen ${p.examen!.anio}${p.examen!.proceso === 'estabilizacion' ? ' · estabilización' : ''}${p.examen!.llamamiento === 'extraordinario' ? ' · extraordinario' : ''}${p.plantilla === 'provisional' ? ' · plantilla provisional' : ''}`;
 
   function crearCarta(): HTMLElement {
@@ -199,7 +215,7 @@ export function escenaEstudio(raiz: HTMLElement) {
     if (!c) {
       const vacia = h('article', { class: 'carta' });
       vacia.style.setProperty('--c', 'var(--primario)');
-      vacia.append(h('div', { class: 'carta-vacia' }, h('h2', {}, sesion.modo === 'fallos' ? 'No hay fallos pendientes' : 'Has visto todas las preguntas'),
+      vacia.append(h('div', { class: 'carta-vacia' }, h('h2', {}, sesion.modo === 'fallos' ? 'No hay fallos pendientes' : sesion.modo === 'clave' ? 'Has repasado todas las imprescindibles' : 'Has visto todas las preguntas'),
         h('p', {}, sesion.modo === 'fallos' ? 'Buen trabajo: no queda ninguna fallada sin dominar. Cambia a «Libre» para seguir.' : 'No quedan preguntas en esta selección. Cambia de modo o de área, o termina la sesión.')));
       return vacia;
     }
@@ -209,7 +225,11 @@ export function escenaEstudio(raiz: HTMLElement) {
     const color = getComputedStyle(document.documentElement).getPropertyValue(`--area-${p.area}`).trim() || area.color;
     carta.style.setProperty('--c', `var(--area-${p.area})`);
     carta.style.setProperty('--c-tinta', tinta(color));
-    carta.append(h('header', { class: 'carta-pestana', html: `<span class="ico">${iconoHTML(ICONO_AREA[p.area])}</span><span class="area">${esc(area.nombre)}</span><span class="origen">${esc(textoOrigen(p))}</span>` }));
+    const luz = dominio.luzPregunta(p.id);
+    const origen = p.origen === 'generada'
+      ? `<span class="distintivo-ia" title="Pregunta nueva redactada por IA con el estilo del tribunal">${iconoHTML('sparkles')}Creada por IA</span>`
+      : `<span class="origen">${esc(textoOrigen(p))}</span>`;
+    carta.append(h('header', { class: 'carta-pestana', html: `${htmlSemaforo(luz)}<span class="ico">${iconoHTML(ICONO_AREA[p.area])}</span><span class="area">${esc(area.nombre)}</span><span class="pestana-dcha">${origen}${htmlPrevision(p.prevision)}</span>` }));
     const cuerpo = h('div', { class: 'carta-cuerpo' });
     if (p.contexto) cuerpo.append(h('p', { class: 'carta-contexto' }, p.contexto));
     if (p.requiere_imagen) {
@@ -229,7 +249,7 @@ export function escenaEstudio(raiz: HTMLElement) {
     carta.append(cuerpo);
     const pie = h('footer', { class: 'carta-pie' });
     const ex = p.examen;
-    pie.append(h('span', { class: 'info' }, ex ? `${ex.parte}.ª parte · ${ex.reserva ? 'reserva ' : 'n.º '}${ex.numero}${sesion.estado.total ? ` · ${sesion.estado.vistas + 1} de ${sesion.estado.total}` : ''}` : ''));
+    pie.append(h('span', { class: 'info' }, ex ? `${ex.parte}.ª parte · ${ex.reserva ? 'reserva ' : 'n.º '}${ex.numero}${sesion.estado.total ? ` · ${sesion.estado.vistas + 1} de ${sesion.estado.total}` : ''}` : `Pregunta nueva para 2027${sesion.estado.total ? ` · ${sesion.estado.vistas + 1} de ${sesion.estado.total}` : ''}`));
     bSaltar = h('button', { class: 'btn btn-fantasma', type: 'button', html: `Saltar <span class="kbd">S</span>` });
     bSaltar.addEventListener('click', () => responder(null));
     bSiguiente = h('button', { class: 'btn btn-principal btn-siguiente', type: 'button', hidden: true, html: `Siguiente ${iconoHTML('arrow-right')}` });
@@ -272,6 +292,11 @@ export function escenaEstudio(raiz: HTMLElement) {
     if (!c || c.respondida || !cartaEl) return;
     callar(); orbe.hablando(false);
     const res = await sesion.responder(orig);
+    dominio.anotar(c.pregunta.id, res);
+    const sem = cartaEl.querySelector<HTMLElement>('.carta-pestana .semaforo');
+    const luzNueva = dominio.luzPregunta(c.pregunta.id);
+    if (sem && !sem.classList.contains(`luz-${luzNueva}`)) { sem.outerHTML = htmlSemaforo(luzNueva); cartaEl.querySelector('.carta-pestana .semaforo')?.classList.add('cambia'); }
+    pintarChips();
     const botones = [...cartaEl.querySelectorAll<HTMLButtonElement>('.opcion')];
     botones.forEach((b) => (b.disabled = true));
     const correcta = botones.find((b) => b.dataset.orig === c.pregunta.correcta)!;
@@ -403,7 +428,8 @@ export function escenaEstudio(raiz: HTMLElement) {
   });
 
   // ——— Otras herramientas ———
-  bStats.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await ventanaEstadisticasSesion(sesion, temario); }));
+  bStats.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await ventanaEstadisticasSesion(sesion, temario, false, dominio); }));
+  bAnalisis.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await ventanaAnalisis(dominio); }));
   bCal.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await abrirCalendario(); }));
   bAj.addEventListener('click', seguro(async () => { sonar('clic', { volumen: 0.6 }); callar(); await abrirAjustes(); }));
 
@@ -415,12 +441,12 @@ export function escenaEstudio(raiz: HTMLElement) {
     sonar('clic', { volumen: 0.6 });
     menu = h('div', { class: 'menu-flotante', role: 'menu' });
     const item = (ic: Parameters<typeof icono>[0], t: string, f: () => void) => { const b = h('button', { role: 'menuitem', type: 'button' }, icono(ic), t); b.addEventListener('click', () => { cerrarMenu(); f(); }); return b; };
-    menu.append(item('layers', 'Modo de estudio', async () => {
+    menu.append(item('libro', 'Mi Temario', () => bTemario.click()), item('layers', 'Modo de estudio', async () => {
       const m = await abrirVentana<ModoEstudio | null>({ titulo: 'Modo de estudio', cerrar: null, acciones: MODOS.map((x) => ({ texto: x.texto, valor: x.valor, tipo: x.valor === sesion.modo ? 'principal' as const : 'secundario' as const })) });
-      if (m === 'simulacro') return void ventanaProximamente('Simulacro oficial', 'Llega en la fase 3.');
+      if (m === 'simulacro') return void ventanaProximamente('Simulacro oficial', 'Llega en la siguiente fase.');
       if (m === 'areas') { const el = await elegirAreas(temario, areasSel); if (el?.length) { areasSel = el; pintarChips(); await reiniciarCola('areas'); } }
       else if (m) await reiniciarCola(m);
-    }), item('timer', 'Objetivo de tiempo', () => bTiempo.click()), item('chart', 'Estadísticas', () => bStats.click()), item('calendar', 'Calendario', () => bCal.click()), item('settings', 'Ajustes', () => bAj.click()));
+    }), item('microscope', 'Análisis forense', () => bAnalisis.click()), item('sparkles', '🤓 Nota del área', () => bNerd.click()), item('timer', 'Objetivo de tiempo', () => bTiempo.click()), item('chart', 'Estadísticas', () => bStats.click()), item('calendar', 'Calendario', () => bCal.click()), item('settings', 'Ajustes', () => bAj.click()));
     document.getElementById('capa-modal')!.append(menu);
     aplicarCristal(menu, { refraccion: false });
     gsap.fromTo(menu, { opacity: 0, y: -8, scale: 0.96, transformOrigin: '100% 0%' }, { opacity: 1, y: 0, scale: 1, duration: 0.24, ease: 'back.out(1.6)' });
@@ -433,7 +459,7 @@ export function escenaEstudio(raiz: HTMLElement) {
     if (objetivo) clearInterval(objetivo.id);
     const { actual, anterior } = await sesion.terminar();
     const r = await ventanaFinSesion(actual, anterior);
-    if (r === 'estadisticas') await ventanaEstadisticasSesion(sesion, temario, true);
+    if (r === 'estadisticas') await ventanaEstadisticasSesion(sesion, temario, true, dominio);
     mostrarEscena((await import('./barajas')).escenaBarajas);
   }
   bFin.addEventListener('click', () => { sonar('clic', { volumen: 0.6 }); terminar(); });
@@ -454,6 +480,7 @@ export function escenaEstudio(raiz: HTMLElement) {
       if (t?.tagName === 'BUTTON' && t !== bSiguiente && !t.classList.contains('opcion')) return;
       e.preventDefault(); siguiente(); return;
     }
+    if (k === 't') { e.preventDefault(); bTemario.click(); return; }
     if (k === 'v' && c) { e.preventDefault(); hablar(c.pregunta.enunciado, { onInicio: () => orbe.hablando(true), onPalabra: () => orbe.latir(), onFin: () => orbe.hablando(false) }); }
   };
   document.addEventListener('keydown', teclas);
@@ -464,6 +491,8 @@ export function escenaEstudio(raiz: HTMLElement) {
   pintarMarcador();
   pintarFeedbackVacio();
   (async () => {
+    await dominio.cargar();
+    pintarChips();
     await sesion.preparar();
     sesion.siguiente();
     const t = gsap.timeline();

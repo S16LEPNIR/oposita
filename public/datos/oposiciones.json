@@ -7,10 +7,12 @@
    "acceso": "libre",
    "disponible": true,
    "color": "lavanda",
-   "convocatoria": "Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)",
-   "plazas": 1700,
+   "convocatoria": "Resolución de 24 de noviembre de 2026 (BOE-A-2026-24839, 26/11/2026)",
+   "anio_convocatoria": 2027,
+   "fecha_boe": "26/11/2026",
+   "plazas": 1450,
    "ejercicio": {
-    "minutos": 90,
+    "minutos": 110,
     "partes": [
      {
       "parte": 1,

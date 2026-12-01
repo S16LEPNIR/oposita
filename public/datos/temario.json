@@ -1,5 +1,5 @@
 {
- "fuente": "Resolución de 18 de diciembre de 2025, de la Secretaría de Estado de Función Pública (BOE núm. 306, de 22/12/2025, BOE-A-2025-26262), Anexo I, apartado 3",
+ "fuente": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Función Pública (BOE-A-2026-24839, de 26/11/2026), recogida en el Código BOE-435 actualizado a 30/11/2026. Programa idéntico al de la Resolución de 18 de diciembre de 2025 (BOE-A-2025-26262)",
  "areas": {
   "A": {
    "nombre": "Constitución y poderes del Estado",
@@ -244,14 +244,14 @@
    "bloque": "II",
    "numero_en_bloque": 11,
    "area": "H",
-   "titulo": "Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones."
+   "titulo": "Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones. Microsoft Teams y OneDrive (novedad de la convocatoria de 2027)."
   },
   {
    "numero": 28,
    "bloque": "II",
    "numero_en_bloque": 12,
    "area": "H",
-   "titulo": "La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web."
+   "titulo": "La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web. Asistentes de inteligencia artificial en el puesto de trabajo: uso responsable y riesgos (novedad de la convocatoria de 2027)."
   }
  ],
  "versiones_ofimatica": "Windows 11 y Microsoft 365 versión de escritorio"

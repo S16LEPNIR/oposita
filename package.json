@@ -12,7 +12,8 @@
     "extraer": "node scripts/extraer.mjs",
     "validar": "node scripts/validar.mjs",
     "capturas": "node scripts/capturas.mjs",
-    "publicar": "node scripts/publicar_web.mjs"
+    "publicar": "node scripts/publicar_web.mjs",
+    "temario": "node scripts/manual.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.0",
